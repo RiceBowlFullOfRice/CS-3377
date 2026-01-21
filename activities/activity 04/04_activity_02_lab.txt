@@ -1,0 +1,101 @@
+login as: jtk230002
+Pre-authentication banner message from server:
+|                       University of Texas at Dallas
+|                       Department of Computer Science
+|
+|                 Use of UTD Information Systems is subject to
+|           the UTD Information Security and Acceptable Use Policy.
+|
+|   Pursuant to Texas Administrative Code 202:
+|   (1) Unauthorized use is prohibited;
+|   (2) Usage may be subject to security testing and monitoring;
+|   (3) Misuse is subject to criminal prosecution; and
+|   (4) No expectation of privacy except as otherwise provided by applicable
+|       privacy laws.
+|
+|        ATTENTION: utdnetid != utdnetid@utdallas.edu (UTD != Google!)
+|
+|    Just use utdnetid, and for the love of programming, STOP USING ALL CAPS!
+|
+|   [[NOTE: All CS Graduate Students should use csgrads1.utdallas.edu      ]]
+|   [[   If you are a CS Graduate Student, you cannot logon to this server.]]
+|
+|
+|  ***** This system will require a connection to the GlobalProtect VPN startin
+> g
+|  on the following dates:
+|
+|  cslinux1.utdallas.edu - June 15, 2020
+|  cslinux2.utdallas.edu - June 22, 2020
+|
+|  ***** GlobalProtect VPN Instructions: https://www.utdallas.edu/oit/howto/vpn
+> /
+|
+End of banner message from server
+Keyboard-interactive authentication prompts from server:
+End of keyboard-interactive prompts from server
+    ┌──────────────────────────────────────────────────────────────────────┐
+    │                 • MobaXterm Personal Edition v25.2 •                 │
+    │               (SSH client, X server and network tools)               │
+    │                                                                      │
+    │ ⮞ SSH session to jtk230002@cslinux1.utdallas.edu                     │
+    │   • Direct SSH      :  ✓                                             │
+    │   • SSH compression :  ✓                                             │
+    │   • SSH-browser     :  ✓                                             │
+    │   • X11-forwarding  :  ✓  (remote display is forwarded through SSH)  │
+    │                                                                      │
+    │ ⮞ For more info, ctrl+click on help or visit our website.            │
+    └──────────────────────────────────────────────────────────────────────┘
+
+Last login: Tue Sep 30 22:34:17 2025 from utdvpn-10-50-178-35.utdallas.edu
+
+                       ***---***---***---***---***---***
+                    csgrads1.utdallas.edu - CentOS Linux 7.9
+                 --All CS Graduate Students should use csgrads1--
+                      cs1.utdallas.edu - CentOS Linux 7.9
+                      cs2.utdallas.edu - CentOS Linux 7.9
+                       ***---***---***---***---***---***
+
+This system is for use by CS students who need a general purpose Linux system
+to complete homework assignments.  Computationally or resource intensive
+simulations will be throttled automatically.
+
+Thank you,
+CS Lab Manager
+cs-labs@utdallas.edu
+
+               /scratch disk space can be used for temporary files.
+      All files within /scratch will be erased on a regular basis (Sunday 0300).
+
+
+{cslinux1:~}
+{cslinux1:~} myname="Jason"
+{cslinux1:~} echo $myname
+Jason
+{cslinux1:~} echo "$myname"
+Jason
+{cslinux1:~} echo '$myname'
+$myname
+{cslinux1:~} readonly myname
+{cslinux1:~} myname="OtherName"
+-bash: myname: readonly variable
+{cslinux1:~} echo $HOME
+/home/010/j/jt/jtk230002
+{cslinux1:~} echo ~
+/home/010/j/jt/jtk230002
+{cslinux1:~} ls~
+bash: ls~: command not found...
+{cslinux1:~} ls ~
+?                           activity02   ch4lab2    ls.out
+act3                        acts         comet.txt  perl5
+act3.txt                    biglist.out  days       public_html
+activity-01_ch2_lab_0l.txt  cd           kkkk       short
+{cslinux1:~} echo $PATH
+/usr/local/bin:/usr/bin:/bin:/usr/ccs/bin:/sbin:/usr/sbin:/usr/local/openwin/bin:/usr/openwin/bin
+{cslinux1:~} nano lab2.sh
+{cslinux1:~} chmod +x lab2.sh
+{cslinux1:~} ./lab2.sh
+Date and Time: Wed Oct  1 19:43:05 CDT 2025
+Home Directory: /home/010/j/jt/jtk230002
+PATH Variable: /usr/local/bin:/usr/bin:/bin:/usr/ccs/bin:/sbin:/usr/sbin:/usr/local/openwin/bin:/usr/openwin/bin
+{cslinux1:~}

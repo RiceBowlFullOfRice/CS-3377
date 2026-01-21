@@ -1,0 +1,882 @@
+login as: jtk230002
+Pre-authentication banner message from server:
+|                       University of Texas at Dallas
+|                       Department of Computer Science
+|
+|                 Use of UTD Information Systems is subject to
+|           the UTD Information Security and Acceptable Use Policy.
+|
+|   Pursuant to Texas Administrative Code 202:
+|   (1) Unauthorized use is prohibited;
+|   (2) Usage may be subject to security testing and monitoring;
+|   (3) Misuse is subject to criminal prosecution; and
+|   (4) No expectation of privacy except as otherwise provided by applicable
+|       privacy laws.
+|
+|        ATTENTION: utdnetid != utdnetid@utdallas.edu (UTD != Google!)
+|
+|    Just use utdnetid, and for the love of programming, STOP USING ALL CAPS!
+|
+|   [[NOTE: All CS Graduate Students should use csgrads1.utdallas.edu      ]]
+|   [[   If you are a CS Graduate Student, you cannot logon to this server.]]
+|
+|
+|  ***** This system will require a connection to the GlobalProtect VPN startin
+> g
+|  on the following dates:
+|
+|  cslinux1.utdallas.edu - June 15, 2020
+|  cslinux2.utdallas.edu - June 22, 2020
+|
+|  ***** GlobalProtect VPN Instructions: https://www.utdallas.edu/oit/howto/vpn
+> /
+|
+End of banner message from server
+Keyboard-interactive authentication prompts from server:
+End of keyboard-interactive prompts from server
+    ┌──────────────────────────────────────────────────────────────────────┐
+    │                 • MobaXterm Personal Edition v25.2 •                 │
+    │               (SSH client, X server and network tools)               │
+    │                                                                      │
+    │ ⮞ SSH session to jtk230002@cslinux1.utdallas.edu                     │
+    │   • Direct SSH      :  ✓                                             │
+    │   • SSH compression :  ✓                                             │
+    │   • SSH-browser     :  ✓                                             │
+    │   • X11-forwarding  :  ✓  (remote display is forwarded through SSH)  │
+    │                                                                      │
+    │ ⮞ For more info, ctrl+click on help or visit our website.            │
+    └──────────────────────────────────────────────────────────────────────┘
+
+Last login: Mon Sep 22 15:03:07 2025 from 10.162.163.91
+
+                       ***---***---***---***---***---***
+                    csgrads1.utdallas.edu - CentOS Linux 7.9
+                 --All CS Graduate Students should use csgrads1--
+                      cs1.utdallas.edu - CentOS Linux 7.9
+                      cs2.utdallas.edu - CentOS Linux 7.9
+                       ***---***---***---***---***---***
+
+This system is for use by CS students who need a general purpose Linux system
+to complete homework assignments.  Computationally or resource intensive
+simulations will be throttled automatically.
+
+Thank you,
+CS Lab Manager
+cs-labs@utdallas.edu
+
+               /scratch disk space can be used for temporary files.
+      All files within /scratch will be erased on a regular basis (Sunday 0300).
+
+{cslinux1:~} # A token is a sequence of characters seperated by whitespace on the command line
+{cslinux1:~} # An argument is a token passed to a command usually teling what to act on (like a filename)
+{cslinux1:~} # An option modifies the behavior of a command
+{cslinux1:~} # You can usually distinguish an option from an argument because options start with '-' (short) or '--' (long)
+{cslinux1:~} date
+Mon Sep 22 15:06:41 CDT 2025
+{cslinux1:~} ls /etc
+\                               localtime
+1                               login.defs
+a2ps                            login.defs.rpmnew
+a2ps.cfg                        logrotate.conf
+a2ps-site.cfg                   logrotate.d
+abrt                            logwatch
+acpi                            lsb-release.d
+adjtime                         lsm
+akonadi                         lvm
+aliases                         lynx.cfg
+aliases.db                      lynx.lss
+aliases.rpmnew                  lynx-site.cfg
+alsa                            machine-id
+alternatives                    magic
+anacrontab                      mailcap
+ant.conf                        mail.rc
+ant.d                           makedumpfile.conf.sample
+asound.conf                     man_db.conf
+at.deny                         mate-settings-daemon
+audisp                          maven
+audit                           mfs
+auto.direct                     mime.types
+auto.direct.170106              mke2fs.conf
+autofs.conf                     modprobe.d
+autofs_ldap_auth.conf           modulefiles
+auto.master                     modules-load.d
+auto.master._20220314-163753    motd
+auto.master._20230106-153909    motd_05-10-2016
+auto.master._20230124-093436    motd.160525
+auto.master._before_ipa_client  motd.d
+auto.master.d                   mtab
+auto.master.orig                mtools.conf
+auto.misc                       multipath
+auto.net                        my.cnf
+auto.smb                        my.cnf.d
+avahi                           nanorc
+bash_completion.d               netconfig
+bashrc                          NetworkManager
+binfmt.d                        networks
+bluetooth                       nfs.conf
+bonobo-activation               nfsmount.conf
+brltty                          nscd.conf
+brltty.conf                     nslcd.conf
+centos-release                  nsswitch.conf
+centos-release-upstream         nsswitch.conf._20220314-163753
+certmonger                      nsswitch.conf._20230106-153909
+cgconfig.conf                   nsswitch.conf._20230124-093436
+cgconfig.d                      nsswitch.conf.bak
+cgrules.conf                    nsswitch.conf._before_ipa_client
+cgsnapshot_blacklist.conf       nsswitch.conf.ipabkp
+chkconfig.d                     nsswitch.conf.orig
+chrony.conf                     nsswitch.conf.rpmnew
+chrony.conf.rpmnew              ntp
+chrony.keys                     ntp.conf
+chrony.keys.rpmnew              numad.conf
+cifs-utils                      odbcinst.ini
+cockpit                         oddjob
+cron.d                          oddjobd.conf
+cron.daily                      oddjobd.conf.d
+cron.deny                       omreg.cfg
+cron.hourly                     omreg.ini
+cron.monthly                    openldap
+crontab                         openmpi-x86_64
+cron.weekly                     openvpn
+crypttab                        openwsman
+csh.cshrc                       opt
+csh.login                       os-release
+cups                            PackageKit
+cupshelpers                     pam.d
+dbus-1                          papersize
+dconf                           passwd
+default                         passwd-
+depmod.d                        passwd.161006
+dhcp                            pbm2ppa.conf
+DIR_COLORS                      pcp
+DIR_COLORS.256color             pcp.conf
+DIR_COLORS.lightbgcolor         pcp.env
+dleyna-server-service.conf      Pegasus
+dnsmasq.conf                    php.d
+dnsmasq.d                       php.ini
+dracut.conf                     pinforc
+dracut.conf.d                   pkcs11
+e2fsck.conf                     pki
+edac                            plymouth
+egl                             pm
+elinks.conf                     pnm2ppa.conf
+enscript.cfg                    polkit-1
+environment                     popt.d
+ethertypes                      portreserve
+exports                         postfix
+exports.d                       ppp
+extlinux.conf                   prelink.conf
+fail2ban                        prelink.conf.d
+favicon.png                     printcap
+fcoe                            profile
+festival                        profile.d
+filesystems                     protocols
+filezilla                       pulse
+firefox                         purple
+firewalld                       python
+flatpak                         qemu-ga
+fonts                           qemu-kvm
+foomatic                        radvd.conf
+fprintd.conf                    rc0.d
+fstab                           rc1.d
+fuse.conf                       rc2.d
+fwupd                           rc3.d
+gconf                           rc4.d
+gcrypt                          rc5.d
+gdbinit                         rc6.d
+gdbinit.d                       rc.d
+gdm                             rc.local
+geoclue                         rdma
+GeoIP.conf                      redhat-lsb
+ghostscript                     redhat-release
+gimp                            request-key.conf
+glvnd                           request-key.d
+gnome-vfs-2.0                   resolv.conf
+gnupg                           resolv.conf.save
+GREP_COLORS                     rpc
+groff                           rpm
+group                           rsyncd.conf
+group-                          rsyslog.conf
+grub2.cfg                       rsyslog.d
+grub.d                          rwtab
+gshadow                         rwtab.d
+gshadow-                        samba
+gss                             sane.d
+gssproxy                        sasl2
+hba.conf                        scl
+hba.conf.010518-21_37_10.bak    screenrc
+hba.conf.010919-12_58_44.bak    securetty
+hba.conf.013119-17_52_52.bak    security
+hba.conf.020119-09_31_23.bak    selinux
+hba.conf.020419-06_18_42.bak    services
+hba.conf.031218-10_35_58.bak    sestatus.conf
+hba.conf.050918-10_36_17.bak    setroubleshoot
+hba.conf.051018-11_34_42.bak    setuptool.d
+hba.conf.051319-13_47_57.bak    sgml
+hba.conf.051719-14_42_48.bak    shadow
+hba.conf.060418-15_45_59.bak    shadow-
+hba.conf.060419-16_58_28.bak    shells
+hba.conf.061418-09_28_20.bak    shells.rpmnew
+hba.conf.081318-11_45_04.bak    skel
+hba.conf.110718-16_59_33.bak    slp.conf
+hba.conf.121918-08_02_10.bak    slp.spi
+highlight                       smartmontools
+host.conf                       snmp
+hostname                        sos.conf
+hosts                           sound
+hosts.allow                     speech-dispatcher
+hosts.deny                      ssh
+hp                              ssl
+html2psrc                       sssd
+idmapd.conf                     statetab
+idmapd.conf._bak                statetab.d
+idmapd.conf.ipabkp              subgid
+ImageMagick-6                   subuid
+init.d                          subversion
+inittab                         sudo.conf
+inputrc                         sudoers
+ipa                             sudoers.d
+iproute2                        sudoers.lecture
+ipsec.conf                      sudoers.rpmnew
+ipsec.d                         sudo-ldap.conf
+ipsec.secrets                   sysconfig
+iscsi                           sysctl.conf
+issue                           sysctl.conf.rpmnew
+issue.181018                    sysctl.d
+issue.d                         systemd
+issue.net                       system-release
+issue.net.ORIG                  system-release-cpe
+issue.NEW                       target
+issue.ORIG                      tcsd.conf
+java                            telegraf
+jvm                             terminfo
+jvm-commmon                     tmpfiles.d
+jwhois.conf                     Trolltech.conf
+kde                             trusted-key.key
+kde4rc                          tuned
+kderc                           udev
+kdump.conf                      udisks2
+kdump.conf.rpmnew               unbound
+kernel                          updatedb.conf
+krb5.conf                       UPower
+krb5.conf._20220314-163753      vconsole.conf
+krb5.conf._20230106-153909      vimrc
+krb5.conf._20230124-093436      virc
+krb5.conf._bak                  virtuoso
+krb5.conf._before_ipa_client    vmware-tools
+krb5.conf.d                     vpnc
+krb5.conf.ipabkp                wgetrc
+krb5.keytab                     wpa_supplicant
+ksmtuned.conf                   X11
+ksysguarddrc                    xdg
+latrace.d                       xinetd.conf
+ld.so.cache                     xinetd.d
+ld.so.conf                      xml
+ld.so.conf.d                    xrdb
+libaudit.conf                   yp.conf
+libblockdev                     yum
+libgda-5.0                      yum.conf
+libibverbs.d                    yumex.conf
+libnl                           yumex.profiles.conf
+libpaper.d                      yum.repos.d
+libreport                       zlogin
+libuser.conf                    zlogout
+libvirt                         zprofile
+lightdm                         zshenv
+locale.conf                     zshrc
+{cslinux1:~} cp file1.txt cp file2.txt
+cp: target ‘file2.txt’ is not a directory
+{cslinux1:~} cp file1.txt file2.txt
+cp: cannot stat ‘file1.txt’: No such file or directory
+{cslinux1:~} ls -l /etc
+total 2940
+-rw-r--r--   1 root root           979 Jan 22  2020 \
+-rw-r--r--   1 root root          1157 May 16  2017 1
+drwxr-xr-x   2 root root          4096 Jun  9  2014 a2ps
+-rw-r--r--   1 root root         15190 Jun  9  2014 a2ps.cfg
+-rw-r--r--   1 root root          2562 Jun  9  2014 a2ps-site.cfg
+drwxr-xr-x.  3 root root          4096 Jan  5  2021 abrt
+drwxr-xr-x   4 root root          4096 Apr 10  2018 acpi
+-rw-r--r--.  1 root root            16 Apr  6  2016 adjtime
+drwxr-xr-x.  2 root root          4096 May 10  2018 akonadi
+-rw-r--r--   1 root root          1554 Mar 10  2017 aliases
+-rw-r--r--.  1 root root         12288 May 20  2020 aliases.db
+-rw-r--r--   1 root root          1529 Mar 31  2020 aliases.rpmnew
+drwxr-xr-x.  3 root root          4096 Dec 19  2019 alsa
+drwxr-xr-x.  2 root root          4096 Aug 26 10:38 alternatives
+-rw-------   1 root root           541 May 16  2023 anacrontab
+-rw-rw-r--   1 root root           391 Oct 30  2018 ant.conf
+drwxr-xr-x.  2 root root          4096 Nov  5  2018 ant.d
+-rw-r--r--   1 root root            55 Aug  8  2019 asound.conf
+-rw-r--r--   1 root root             1 May 18  2022 at.deny
+drwxr-x---.  3 root root          4096 Dec 19  2019 audisp
+drwxr-x---.  3 root root          4096 Dec 19  2019 audit
+-rw-rw-r--   1 root cslinuxtech   1670 Feb  7  2024 auto.direct
+-rw-r--r--   1 root root          1580 Jan  6  2017 auto.direct.170106
+-rw-r--r--   1 root root         15137 Mar  7  2023 autofs.conf
+-rw-------   1 root root           232 Mar  7  2023 autofs_ldap_auth.conf
+-rw-r--r--   1 root root           840 Jan 24  2023 auto.master
+-rw-------   1 root root           840 Mar 14  2022 auto.master._20220314-163753
+-rw-------   1 root root           840 Jan  6  2023 auto.master._20230106-153909
+-rw-------   1 root root           840 Jan 24  2023 auto.master._20230124-093436
+-rw-r--r--   1 root root           840 Aug 29 17:25 auto.master._before_ipa_client
+drwxr-xr-x.  2 root root          4096 Mar  7  2023 auto.master.d
+-rw-r--r--   1 root root           795 Nov 20  2015 auto.master.orig
+-rw-r--r--   1 root root           524 Mar  7  2023 auto.misc
+-rwxr-xr-x   1 root root          1260 Mar  7  2023 auto.net
+-rwxr-xr-x   1 root root           687 Mar  7  2023 auto.smb
+drwxr-xr-x.  4 root root          4096 May 20  2020 avahi
+drwxr-xr-x.  2 root root          4096 Aug 15  2024 bash_completion.d
+-rw-r--r--   1 root root          2853 Jan 22  2024 bashrc
+drwxr-xr-x.  2 root root          4096 Dec  7  2023 binfmt.d
+drwxr-xr-x   2 root root          4096 Jan  5  2021 bluetooth
+drwxr-xr-x   2 root root          4096 May  3  2016 bonobo-activation
+drwxr-xr-x.  2 root root         12288 Jan  9  2019 brltty
+-rw-r--r--   1 root root         21929 Apr 10  2018 brltty.conf
+-rw-r--r--   1 root root            37 May 21  2024 centos-release
+-rw-r--r--   1 root root            51 May 21  2024 centos-release-upstream
+drwxr-xr-x.  2 root root          4096 Dec 21  2021 certmonger
+-rw-r--r--   1 root root           676 Aug  8  2019 cgconfig.conf
+drwxr-xr-x.  2 root root          4096 Aug  8  2019 cgconfig.d
+-rw-r--r--.  1 root root           265 Apr  6  2016 cgrules.conf
+-rw-r--r--   1 root root           131 Aug  8  2019 cgsnapshot_blacklist.conf
+drwxr-xr-x.  2 root root          4096 Oct 13  2020 chkconfig.d
+-rw-r--r--   1 root root           984 Jan 30  2017 chrony.conf
+-rw-r--r--   1 root root          1108 Jan 31  2017 chrony.conf.rpmnew
+-rw-r-----.  1 root chrony          62 Apr  7  2016 chrony.keys
+-rw-r-----   1 root chrony         481 Jan 31  2017 chrony.keys.rpmnew
+drwxr-xr-x.  2 root root          4096 May 20  2024 cifs-utils
+drwxr-xr-x   4 root root          4096 Dec  7  2021 cockpit
+drwxr-xr-x.  2 root root          4096 Aug 15  2023 cron.d
+drwxr-xr-x.  2 root root          4096 May 20  2020 cron.daily
+-rw-------   1 root root             0 May 16  2023 cron.deny
+drwxr-xr-x.  2 root root          4096 Aug 15  2023 cron.hourly
+drwxr-xr-x.  2 root root          4096 Jun  9  2014 cron.monthly
+-rw-r--r--.  1 root root           451 Jun  9  2014 crontab
+drwxr-xr-x.  2 root root          4096 Jun  9  2014 cron.weekly
+-rw-------.  1 root root             0 Apr  6  2016 crypttab
+-rw-r--r--   1 root root          1620 Mar 31  2020 csh.cshrc
+-rw-r--r--   1 root root          1103 Mar 31  2020 csh.login
+drwxr-xr-x.  5 root lp            4096 Sep 20 20:43 cups
+drwxr-xr-x.  2 root root          4096 May 20  2020 cupshelpers
+drwxr-xr-x.  4 root root          4096 Jan  5  2021 dbus-1
+drwxr-xr-x.  4 root root          4096 Nov  2  2018 dconf
+drwxr-xr-x.  2 root root          4096 Aug 15  2024 default
+drwxr-xr-x.  2 root root          4096 May 20  2020 depmod.d
+drwxr-x---.  4 root root          4096 Jun 11  2024 dhcp
+-rw-r--r--   1 root root          5090 Nov 16  2020 DIR_COLORS
+-rw-r--r--   1 root root          5725 Nov 16  2020 DIR_COLORS.256color
+-rw-r--r--   1 root root          4669 Nov 16  2020 DIR_COLORS.lightbgcolor
+-rw-r--r--   1 root root          1174 Apr 10  2018 dleyna-server-service.conf
+-rw-r--r--   1 root root         26832 Jul 21  2021 dnsmasq.conf
+drwxr-xr-x.  2 root root          4096 Jul 21  2021 dnsmasq.d
+-rw-r--r--   1 root root          1285 Sep 30  2020 dracut.conf
+drwxr-xr-x.  2 root root          4096 Sep 30  2020 dracut.conf.d
+-rw-r--r--   1 root root           112 Sep 30  2020 e2fsck.conf
+drwxr-xr-x   2 root root          4096 Dec 19  2019 edac
+drwxr-xr-x   3 root root          4096 Jan  9  2019 egl
+-rw-r--r--   1 root root          1093 Jan 10  2019 elinks.conf
+-rw-r--r--   1 root root          4760 Aug  8  2019 enscript.cfg
+-rw-r--r--   1 root root             0 Mar 31  2020 environment
+-rw-r--r--   1 root root          1317 Apr 10  2018 ethertypes
+-rw-r--r--   1 root root             0 Jun  7  2013 exports
+drwxr-xr-x.  2 root root          4096 Oct 14  2021 exports.d
+lrwxrwxrwx   1 root root            30 Jan  9  2019 extlinux.conf -> ../boot/extlinux/extlinux.conf
+drwxr-xr-x   6 root root          4096 Nov 10  2021 fail2ban
+lrwxrwxrwx.  1 root root            56 Apr  6  2016 favicon.png -> /usr/share/icons/hicolor/16x16/apps/fedora-logo-icon.png
+drwxr-xr-x.  2 root root          4096 May 17  2019 fcoe
+drwxr-xr-x   2 root root          4096 May 10  2018 festival
+-rw-r--r--   1 root root            70 Mar 31  2020 filesystems
+drwxr-xr-x   2 root root          4096 Apr  9  2014 filezilla
+drwxr-xr-x   3 root root          4096 Jun 18  2024 firefox
+drwxr-x---.  7 root root          4096 Aug 13  2021 firewalld
+drwxr-xr-x   3 root root          4096 Jan  5  2018 flatpak
+drwxr-xr-x.  3 root root          4096 Jan  9  2019 fonts
+drwxr-xr-x.  2 root root          4096 Jan  5  2021 foomatic
+-rw-r--r--   1 root root            20 Oct 30  2018 fprintd.conf
+-rw-r--r--   1 root root           783 May 27  2020 fstab
+-rw-r--r--   1 root root            38 Oct 30  2018 fuse.conf
+drwxr-xr-x   3 root root          4096 May 20  2020 fwupd
+drwxr-xr-x.  7 root root          4096 Apr  6  2016 gconf
+drwxr-xr-x.  2 root root          4096 Aug  2  2017 gcrypt
+-rw-r--r--   1 root root           265 Sep 30  2020 gdbinit
+drwxr-xr-x.  2 root root          4096 Sep 30  2020 gdbinit.d
+drwxr-xr-x.  6 root root          4096 Jan  5  2021 gdm
+drwxr-xr-x.  2 root root          4096 Jan  9  2019 geoclue
+-rw-r--r--   1 root root          1704 Jun 12  2023 GeoIP.conf
+drwxr-xr-x.  2 root root          4096 Sep 30  2020 ghostscript
+drwxr-xr-x.  3 root root          4096 Apr 10  2018 gimp
+drwxr-xr-x   3 root root          4096 Jan  9  2019 glvnd
+drwxr-xr-x   3 root root          4096 May  3  2016 gnome-vfs-2.0
+drwxr-xr-x.  2 root root          4096 Jul 13  2018 gnupg
+-rw-r--r--   1 root root            94 Mar 24  2017 GREP_COLORS
+drwxr-xr-x.  4 root root          4096 Apr  6  2016 groff
+-rw-r--r--   1 root root          1292 Jun 23 15:31 group
+-rw-r--r--.  1 root root          1277 Sep 13  2023 group-
+lrwxrwxrwx   1 root root            22 May 20  2024 grub2.cfg -> ../boot/grub2/grub.cfg
+drwx------.  2 root root          4096 May 20  2024 grub.d
+----------   1 root root          1001 Jun 23 15:31 gshadow
+----------.  1 root root           990 Sep 13  2023 gshadow-
+drwxr-xr-x.  3 root root          4096 Nov 30  2022 gss
+drwxr-xr-x.  2 root root          4096 Dec 21  2021 gssproxy
+-rw-------   1 root root           904 Jun  4  2019 hba.conf
+-rw-------   1 root root           904 Jan  5  2018 hba.conf.010518-21_37_10.bak
+-rw-------   1 root root           904 Dec 19  2018 hba.conf.010919-12_58_44.bak
+-rw-------   1 root root           904 Jan  9  2019 hba.conf.013119-17_52_52.bak
+-rw-------   1 root root           904 Jan 31  2019 hba.conf.020119-09_31_23.bak
+-rw-------   1 root root           904 Feb  1  2019 hba.conf.020419-06_18_42.bak
+-rw-------   1 root root           904 Jan  5  2018 hba.conf.031218-10_35_58.bak
+-rw-------   1 root root           904 Mar 12  2018 hba.conf.050918-10_36_17.bak
+-rw-------   1 root root           904 May  9  2018 hba.conf.051018-11_34_42.bak
+-rw-------   1 root root           904 Feb  4  2019 hba.conf.051319-13_47_57.bak
+-rw-------   1 root root           904 May 13  2019 hba.conf.051719-14_42_48.bak
+-rw-------   1 root root           904 May 10  2018 hba.conf.060418-15_45_59.bak
+-rw-------   1 root root           904 May 17  2019 hba.conf.060419-16_58_28.bak
+-rw-------   1 root root           904 Jun  4  2018 hba.conf.061418-09_28_20.bak
+-rw-------   1 root root           904 Jun 14  2018 hba.conf.081318-11_45_04.bak
+-rw-------   1 root root           904 Aug 13  2018 hba.conf.110718-16_59_33.bak
+-rw-------   1 root root           904 Nov  7  2018 hba.conf.121918-08_02_10.bak
+drwxr-xr-x.  2 root root          4096 Apr  6  2016 highlight
+-rw-r--r--   1 root root             9 Jun  7  2013 host.conf
+-rw-r--r--.  1 root root            22 Aug 29 17:25 hostname
+-rw-r--r--   1 root root           262 Jun  4  2019 hosts
+-rw-r--r--   1 root root           370 Jun  7  2013 hosts.allow
+-rw-r--r--   1 root root           460 Jun  7  2013 hosts.deny
+drwxr-xr-x.  2 root root          4096 May 20  2020 hp
+-rw-r--r--   1 root root           298 Jun 10  2014 html2psrc
+-r--r-----   1 root root           101 Jan  6  2023 idmapd.conf
+-rw-------   1 root root            89 Jan  6  2023 idmapd.conf._bak
+-rw-r--r--   1 root root          4849 Apr 10  2018 idmapd.conf.ipabkp
+drwxr-xr-x   2 root root          4096 May 20  2024 ImageMagick-6
+lrwxrwxrwx   1 root root            11 Jan  5  2021 init.d -> rc.d/init.d
+-rw-r--r--   1 root root           511 Nov 16  2020 inittab
+-rw-r--r--   1 root root           942 Jun  7  2013 inputrc
+drwxr-xr-x.  3 root root          4096 Aug 29 17:26 ipa
+drwxr-xr-x.  2 root root          4096 Jan  5  2021 iproute2
+-rw-r--r--   1 root root          1073 Aug  6  2020 ipsec.conf
+drwx------.  3 root root          4096 Aug  6  2020 ipsec.d
+-rw-------   1 root root            31 Aug  6  2020 ipsec.secrets
+drwxr-xr-x.  2 root root          4096 Dec 21  2021 iscsi
+-rw-r--r--   1 root root          1094 Oct  4  2021 issue
+-rw-r--r--   1 root root           902 Oct 18  2018 issue.181018
+drwxr-xr-x   2 root root          4096 Dec  7  2021 issue.d
+lrwxrwxrwx   1 root root             5 Jun  6  2016 issue.net -> issue
+-rw-r--r--.  1 root root            22 Dec  9  2015 issue.net.ORIG
+-rw-r--r--   1 root root          1005 Jan 22  2020 issue.NEW
+-rw-r--r--.  1 root root            23 Dec  9  2015 issue.ORIG
+drwxr-xr-x.  3 root root          4096 Apr  6  2016 java
+drwxr-xr-x.  2 root root          4096 Nov 20  2015 jvm
+drwxr-xr-x.  2 root root          4096 Nov 20  2015 jvm-commmon
+-rw-r--r--   1 root root         74554 Sep 18  2019 jwhois.conf
+drwxr-xr-x.  5 root root          4096 Apr  6  2016 kde
+-rw-r--r--   1 root root           271 Jul  8  2008 kde4rc
+-rw-r--r--   1 root root           204 Jul  8  2008 kderc
+-rw-r--r--   1 root root          7311 Aug 13  2021 kdump.conf
+-rw-r--r--   1 root root          7274 Aug  8  2019 kdump.conf.rpmnew
+drwxr-xr-x.  3 root root          4096 Apr  6  2016 kernel
+-rw-r--r--   1 root root          1701 Sep 20 20:42 krb5.conf
+-rw-------   1 root root             0 Mar 14  2022 krb5.conf._20220314-163753
+-rw-------   1 root root             0 Jan  6  2023 krb5.conf._20230106-153909
+-rw-------   1 root root             0 Jan 24  2023 krb5.conf._20230124-093436
+-rw-------   1 root root           764 Aug 29 17:26 krb5.conf._bak
+-rw-r--r--   1 root root             0 Aug 29 17:25 krb5.conf._before_ipa_client
+drwxr-xr-x   2 root root          4096 Nov 30  2022 krb5.conf.d
+-rw-r--r--   1 root root             0 Aug 29 17:26 krb5.conf.ipabkp
+-rw-------   1 root root           644 Aug 29 17:26 krb5.keytab
+-rw-r--r--   1 root root           478 Jan  7  2022 ksmtuned.conf
+-rw-r--r--   1 root root          1174 May  7  2015 ksysguarddrc
+drwxr-xr-x.  3 root root          4096 Apr  6  2016 latrace.d
+-rw-r--r--   1 root root        196627 Aug 26 10:38 ld.so.cache
+-rw-r--r--   1 root root            28 Feb 27  2013 ld.so.conf
+drwxr-xr-x.  2 root root          4096 Aug 15  2024 ld.so.conf.d
+-rw-r-----   1 root root           191 Mar  1  2019 libaudit.conf
+drwxr-xr-x   3 root root          4096 Mar 31  2020 libblockdev
+drwxr-xr-x   2 root root          4096 Aug 26 10:38 libgda-5.0
+drwxr-xr-x.  2 root root          4096 Aug 13  2021 libibverbs.d
+drwxr-xr-x.  2 root root          4096 Jan  5  2018 libnl
+drwxr-xr-x   2 root root          4096 Sep 30  2020 libpaper.d
+drwxr-xr-x.  6 root root          4096 May 20  2020 libreport
+-rw-r--r--.  1 root root          2388 Apr 26  2016 libuser.conf
+drwx------.  4 root root          4096 Aug 13  2021 libvirt
+drwxr-xr-x   3 root root          4096 May 10  2018 lightdm
+-rw-r--r--.  1 root root            19 Apr  6  2016 locale.conf
+lrwxrwxrwx.  1 root root            37 Apr  6  2016 localtime -> ../usr/share/zoneinfo/America/Chicago
+-rw-r--r--.  1 root root          2043 Apr 26  2016 login.defs
+-rw-r--r--   1 root root          2027 Aug  6  2019 login.defs.rpmnew
+-rw-r--r--   1 root root           662 Jul 31  2013 logrotate.conf
+drwxr-xr-x.  2 root root          4096 Aug 18 13:18 logrotate.d
+drwxr-xr-x   4 root root          4096 Aug 16  2018 logwatch
+drwxr-xr-x.  2 root root          4096 May 10  2018 lsb-release.d
+drwxr-xr-x.  3 root root          4096 Aug 13  2021 lsm
+drwxr-xr-x.  6 root root          4096 Aug 13  2021 lvm
+-rw-r--r--.  1 root root        156265 Jun  9  2014 lynx.cfg
+-rw-r--r--.  1 root root          3581 Jun  9  2014 lynx.lss
+-rw-r--r--.  1 root root            66 Jun  9  2014 lynx-site.cfg
+-r--r--r--.  1 root root            33 Apr  6  2016 machine-id
+-rw-r--r--   1 root root           111 Sep 30  2020 magic
+-rw-r--r--.  1 root root           272 May 14  2013 mailcap
+-rw-r--r--   1 root root          1968 Apr 11  2018 mail.rc
+-rw-r--r--   1 root root          5122 Jun  9  2021 makedumpfile.conf.sample
+-rw-r--r--   1 root root          5171 Oct 30  2018 man_db.conf
+drwxr-xr-x   3 root root          4096 Jan  7  2018 mate-settings-daemon
+drwxr-xr-x.  2 root root          4096 Nov 20  2015 maven
+drwxr-xr-x   2 root root          4096 Aug 15  2024 mfs
+-rw-r--r--.  1 root root         51787 May 14  2013 mime.types
+-rw-r--r--   1 root root          1106 Sep 30  2020 mke2fs.conf
+drwxr-xr-x.  2 root root          4096 Aug 15  2024 modprobe.d
+drwxr-xr-x   3 root root          4096 May 10  2018 modulefiles
+drwxr-xr-x.  2 root root          4096 Dec  7  2023 modules-load.d
+-rw-r--r--   1 root root           756 Jan 11  2021 motd
+-rw-r--r--   1 root root             0 Jun  7  2013 motd_05-10-2016
+-rw-r--r--   1 root root           617 May 25  2016 motd.160525
+drwxr-xr-x   2 root root          4096 Dec  7  2021 motd.d
+lrwxrwxrwx.  1 root root            17 Apr  6  2016 mtab -> /proc/self/mounts
+-rw-r--r--.  1 root root          2620 Jun 10  2014 mtools.conf
+drwxr-xr-x.  2 root root          4096 Nov 16  2022 multipath
+-rw-r--r--   1 root root           570 Sep 30  2020 my.cnf
+drwxr-xr-x.  2 root root          4096 Jan  5  2021 my.cnf.d
+-rw-r--r--.  1 root root          8892 Jun  9  2014 nanorc
+-rw-r--r--   1 root root           767 Aug  8  2019 netconfig
+drwxr-xr-x.  8 root root          4096 Jun 11  2024 NetworkManager
+-rw-r--r--   1 root root            58 Nov 16  2020 networks
+-rw-r--r--   1 root root          1023 Oct 14  2021 nfs.conf
+-rw-r--r--   1 root root          3391 Oct 14  2021 nfsmount.conf
+-rw-r--r--   1 root root          2742 May 21  2020 nscd.conf
+-rw-------.  1 root root          4839 May 21  2020 nslcd.conf
+-rw-r--r--   1 root root          1762 Aug 29 17:26 nsswitch.conf
+-rw-------   1 root root          1695 Mar 14  2022 nsswitch.conf._20220314-163753
+-rw-------   1 root root          1695 Jan  6  2023 nsswitch.conf._20230106-153909
+-rw-------   1 root root          1695 Jan 24  2023 nsswitch.conf._20230124-093436
+-rw-r--r--   1 root root          1691 May 19  2017 nsswitch.conf.bak
+-rw-r--r--   1 root root          1695 Aug 29 17:25 nsswitch.conf._before_ipa_client
+-rw-r--r--   1 root root          1695 Aug 29 17:25 nsswitch.conf.ipabkp
+-rw-r--r--   1 root root          1746 May 17  2016 nsswitch.conf.orig
+-rw-r--r--   1 root root          1938 Aug  6  2019 nsswitch.conf.rpmnew
+drwxr-xr-x.  3 root root          4096 Aug 12  2020 ntp
+-rw-r--r--   1 root root          2270 Jun  8  2016 ntp.conf
+-rw-r--r--   1 root root            91 Dec  3  2012 numad.conf
+-rw-r--r--   1 root root           577 Aug  8  2019 odbcinst.ini
+drwxr-xr-x.  2 root root          4096 Mar  5  2015 oddjob
+-rw-r--r--.  1 root root          4922 Mar  5  2015 oddjobd.conf
+drwxr-xr-x.  2 root root          4096 Apr  6  2016 oddjobd.conf.d
+lrwxrwxrwx   1 root root            32 Aug 13  2021 omreg.cfg -> /opt/dell/srvadmin/etc/omreg.cfg
+-rwxr-xr-x   1 root root            43 May 27  2021 omreg.ini
+drwxr-xr-x.  4 root root          4096 Aug 29 17:26 openldap
+drwxr-xr-x   2 root root          4096 Dec 19  2019 openmpi-x86_64
+drwxr-xr-x   4 root root          4096 Mar 17  2022 openvpn
+drwxr-xr-x   2 root root          4096 Jan  5  2021 openwsman
+drwxr-xr-x.  2 root root          4096 Apr 10  2018 opt
+lrwxrwxrwx   1 root root            21 Aug 15  2024 os-release -> ../usr/lib/os-release
+drwxr-xr-x.  2 root root          4096 May 20  2020 PackageKit
+drwxr-xr-x.  2 root root          4096 Aug 29 17:26 pam.d
+-rw-r--r--   1 root root            68 Sep 30  2020 papersize
+-rw-r--r--   1 root root          3629 Jun 23 15:31 passwd
+-rw-r--r--.  1 root root          3561 Sep 13  2023 passwd-
+-rw-r--r--   1 root root          3266 Oct  6  2016 passwd.161006
+-rw-r--r--.  1 root root          1362 Jun  9  2014 pbm2ppa.conf
+drwxr-xr-x. 11 root root          4096 Dec 15  2020 pcp
+-rw-r--r--   1 root root          6460 Dec 15  2020 pcp.conf
+-rw-r--r--   1 root root          6662 Dec 15  2020 pcp.env
+drwxr-x---.  2 root pegasus       4096 May 10  2018 Pegasus
+drwxr-xr-x.  2 root root          4096 May 20  2020 php.d
+-rw-r--r--   1 root root         64945 Mar 31  2020 php.ini
+-rw-r--r--.  1 root root          2872 Jun  9  2014 pinforc
+drwxr-xr-x.  3 root root          4096 Aug  4  2017 pkcs11
+drwxr-xr-x. 13 root root          4096 Jan  9  2019 pki
+drwxr-xr-x.  2 root root          4096 Oct  1  2020 plymouth
+drwxr-xr-x.  5 root root          4096 Apr 10  2018 pm
+-rw-r--r--.  1 root root          6300 Jun  9  2014 pnm2ppa.conf
+drwxr-xr-x.  5 root root          4096 Jan 25  2022 polkit-1
+drwxr-xr-x.  2 root root          4096 Jun  9  2014 popt.d
+drwxr-xr-x   2 root root          4096 May 10  2018 portreserve
+drwxr-xr-x.  2 root root          4096 May 20  2020 postfix
+drwxr-xr-x.  3 root root          4096 Jan  5  2021 ppp
+-rw-r--r--   1 root root           789 Nov  4  2016 prelink.conf
+drwxr-xr-x.  2 root root          4096 May 20  2024 prelink.conf.d
+-rw-r--r--   1 root root           233 Jun  7  2013 printcap
+-rw-r--r--   1 root root          1819 Mar 31  2020 profile
+drwxr-xr-x.  2 root root          4096 Aug 15  2024 profile.d
+-rw-r--r--   1 root root          6545 Mar 31  2020 protocols
+drwxr-xr-x   2 root root          4096 Aug 13  2021 pulse
+drwxr-xr-x   2 root root          4096 Jan  5  2021 purple
+drwxr-xr-x.  2 root root          4096 Dec 21  2023 python
+drwxr-xr-x.  3 root root          4096 Dec 19  2019 qemu-ga
+drwxr-xr-x.  2 root root          4096 May 19  2022 qemu-kvm
+-rw-r--r--   1 root root           433 Oct 30  2018 radvd.conf
+lrwxrwxrwx   1 root root            10 Jan  5  2021 rc0.d -> rc.d/rc0.d
+lrwxrwxrwx   1 root root            10 Jan  5  2021 rc1.d -> rc.d/rc1.d
+lrwxrwxrwx   1 root root            10 Jan  5  2021 rc2.d -> rc.d/rc2.d
+lrwxrwxrwx   1 root root            10 Jan  5  2021 rc3.d -> rc.d/rc3.d
+lrwxrwxrwx   1 root root            10 Jan  5  2021 rc4.d -> rc.d/rc4.d
+lrwxrwxrwx   1 root root            10 Jan  5  2021 rc5.d -> rc.d/rc5.d
+lrwxrwxrwx   1 root root            10 Jan  5  2021 rc6.d -> rc.d/rc6.d
+drwxr-xr-x. 10 root root          4096 Aug 29 15:09 rc.d
+lrwxrwxrwx   1 root root            13 Jan 14  2024 rc.local -> rc.d/rc.local
+drwxr-xr-x.  3 root root          4096 Aug 13  2021 rdma
+drwxr-xr-x.  2 root root          4096 Apr  6  2016 redhat-lsb
+lrwxrwxrwx   1 root root            14 Aug 15  2024 redhat-release -> centos-release
+-rw-r--r--.  1 root root          1787 Jun  9  2014 request-key.conf
+drwxr-xr-x.  2 root root          4096 Dec 21  2021 request-key.d
+-rw-r--r--   1 root root           145 Aug 29 14:43 resolv.conf
+-rw-r--r--   1 root root           121 Sep  5  2023 resolv.conf.save
+-rw-r--r--   1 root root          1634 Dec 24  2012 rpc
+drwxr-xr-x.  2 root root          4096 Aug 15  2024 rpm
+-rw-r--r--   1 root root           458 Dec 15  2022 rsyncd.conf
+-rw-r--r--   1 root root          4256 Apr 11  2017 rsyslog.conf
+drwxr-xr-x.  2 root root          4096 Jan 14  2024 rsyslog.d
+-rw-r--r--   1 root root          1008 Nov 16  2020 rwtab
+drwxr-xr-x.  2 root root          4096 May 20  2024 rwtab.d
+drwxr-xr-x.  2 root root          4096 Dec 21  2023 samba
+drwxr-xr-x.  3 root root          4096 Jan  9  2019 sane.d
+drwxr-xr-x.  2 root root          4096 May 19  2022 sasl2
+drwxr-xr-x.  3 root root          4096 Jan  9  2019 scl
+-rw-r--r--   1 root root          6722 Mar  9  2021 screenrc
+-rw-------   1 root root           221 Mar 31  2020 securetty
+drwxr-xr-x.  6 root root          4096 Dec 21  2023 security
+drwxr-xr-x.  5 root root          4096 Nov 16  2020 selinux
+-rw-r--r--   1 root root        670293 Jun  7  2013 services
+-rw-r--r--   1 root root           216 Mar 31  2020 sestatus.conf
+drwxr-xr-x.  2 root root          4096 May 20  2020 setroubleshoot
+drwxr-xr-x.  2 root root          4096 Apr  6  2016 setuptool.d
+drwxr-xr-x.  3 root root          4096 Feb  7  2022 sgml
+----------   1 root root          1599 Jun 23 15:31 shadow
+----------.  1 root root          1570 Sep 13  2023 shadow-
+-rw-r--r--.  1 root root           118 Aug 31  2023 shells
+-rw-r--r--   1 root root            44 Oct 30  2018 shells.rpmnew
+drwxr-xr-x.  3 root root          4096 Aug 15  2023 skel
+-rw-r--r--   1 root root         12589 Dec 23  2019 slp.conf
+-rw-r--r--   1 root root          2707 Dec 23  2019 slp.spi
+drwxr-xr-x.  3 root root          4096 May 20  2020 smartmontools
+drwxr-xr-x   2 root root          4096 Mar 21  2025 snmp
+-rw-r--r--   1 root root           138 Feb 20  2024 sos.conf
+drwxr-xr-x   3 root root          4096 May  3  2016 sound
+drwxr-xr-x   4 root root          4096 May 10  2018 speech-dispatcher
+drwxr-xr-x.  3 root root          4096 Sep  3  2024 ssh
+drwxr-xr-x.  2 root root          4096 Dec 21  2023 ssl
+drwx--x--x.  3 sssd sssd          4096 Aug 29 17:26 sssd
+-rw-r--r--   1 root root           212 Nov 16  2020 statetab
+drwxr-xr-x.  2 root root          4096 Nov 16  2020 statetab.d
+-rw-r--r--   1 root root             0 Mar 31  2020 subgid
+-rw-r--r--   1 root root             0 Mar 31  2020 subuid
+drwxr-xr-x.  2 root root          4096 Sep 30  2020 subversion
+-rw-r-----   1 root root          1786 Jan  7  2022 sudo.conf
+-r--r-----   1 root root          3974 Jan  5  2021 sudoers
+drwxr-x---.  2 root root          4096 Jun 23 15:31 sudoers.d
+-rw-r--r--   1 root root            82 May 31  2016 sudoers.lecture
+-r--r-----   1 root root          4328 Oct 30  2018 sudoers.rpmnew
+-rw-r-----   1 root root          3181 Jan  7  2022 sudo-ldap.conf
+drwxr-xr-x.  7 root root          4096 Aug 29 17:26 sysconfig
+-rw-r--r--   1 root root           294 Sep 29  2017 sysctl.conf
+-rw-r--r--   1 root root           449 Nov  5  2016 sysctl.conf.rpmnew
+drwxr-xr-x.  2 root root          4096 Dec  7  2023 sysctl.d
+drwxr-xr-x.  4 root root          4096 Jan 14  2024 systemd
+lrwxrwxrwx   1 root root            14 Aug 15  2024 system-release -> centos-release
+-rw-r--r--   1 root root            23 May 21  2024 system-release-cpe
+drwxr-xr-x.  4 root root          4096 Dec 15  2020 target
+-rw-------   1 tss  tss           7046 Aug  3  2017 tcsd.conf
+drwxr-xr-x   3 root root          4096 Aug 18 13:18 telegraf
+drwxr-xr-x.  2 root root          4096 Sep  6  2017 terminfo
+drwxr-xr-x.  2 root root          4096 Dec  7  2023 tmpfiles.d
+-rw-r--r--   1 root root            45 May 10  2012 Trolltech.conf
+-rw-r--r--   1 root root           750 Jun 11  2024 trusted-key.key
+drwxr-xr-x.  3 root root          4096 Dec 21  2022 tuned
+drwxr-xr-x.  3 root root          4096 Jan 14  2024 udev
+drwxr-xr-x.  2 root root          4096 May 20  2020 udisks2
+drwxr-xr-x.  2 root root          4096 Aug 12  2020 unbound
+-rw-r--r--   1 root root           557 Apr 10  2018 updatedb.conf
+drwxr-xr-x.  2 root root          4096 Jan  9  2019 UPower
+-rw-r--r--.  1 root root            37 Apr  6  2016 vconsole.conf
+-rw-r--r--   1 root root          1982 Dec 15  2020 vimrc
+-rw-r--r--   1 root root          1982 Dec 15  2020 virc
+drwxr-xr-x.  2 root root          4096 Dec 19  2019 virtuoso
+drwxr-xr-x.  4 root root          4096 Jan 14  2024 vmware-tools
+drwxr-xr-x   2 root root          4096 Sep 11  2017 vpnc
+-rw-r--r--   1 root root          4479 May 15  2019 wgetrc
+drwxr-xr-x.  2 root root          4096 Aug 13  2021 wpa_supplicant
+drwxr-xr-x.  7 root root          4096 Jan  9  2019 X11
+drwxr-xr-x.  7 root root          4096 Jan  9  2019 xdg
+-rw-------   1 root root          1001 Apr  1  2020 xinetd.conf
+drwxr-xr-x.  2 root root          4096 May 20  2020 xinetd.d
+drwxr-xr-x.  3 root root          4096 Jan  5  2018 xml
+drwxr-xr-x   2 root root          4096 Jan  7  2018 xrdb
+-rw-r--r--   1 root root           619 Aug 29 17:26 yp.conf
+drwxr-xr-x.  6 root root          4096 Jan  5  2021 yum
+-rw-r--r--   1 root root           970 Oct  1  2020 yum.conf
+-rw-r--r--   1 root root           188 Apr 21  2015 yumex.conf
+-rw-r--r--   1 root root            32 Apr 21  2015 yumex.profiles.conf
+drwxr-xr-x.  2 root root          4096 Jul 30 10:52 yum.repos.d
+-rw-r--r--   1 root root           252 Apr  7  2020 zlogin
+-rw-r--r--   1 root root            86 Apr  7  2020 zlogout
+-rw-r--r--   1 root root           375 Apr  7  2020 zprofile
+-rw-r--r--   1 root root           510 Apr  7  2020 zshenv
+-rw-r--r--   1 root root          1135 Apr  7  2020 zshrc
+{cslinux1:~} ls -r
+public_html  kkkk     cd    activity02                  act3.txt  ?
+perl5        ch4lab2  acts  activity-01_ch2_lab_0l.txt  act3
+{cslinux1:~} ls -lr
+total 344
+drwx--x--x 2 jtk230002 sn  0 Apr 12  2024 public_html
+drwxr-xr-x 2 jtk230002 sn  0 Aug 28 13:27 perl5
+-rw------- 1 jtk230002 sn  0 Sep  2 13:14 kkkk
+drwx--x--x 2 jtk230002 sn 21 Sep 15 15:16 ch4lab2
+drwx--x--x 2 jtk230002 sn  0 Sep  8 18:57 cd
+drwx--x--x 3 jtk230002 sn 20 Aug 28 14:00 acts
+drwx--x--x 2 jtk230002 sn 81 Sep  8 19:16 activity02
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 activity-01_ch2_lab_0l.txt
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3.txt
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 ?
+{cslinux1:~} cp -r mydir backup_mydir
+cp: cannot stat ‘mydir’: No such file or directory
+{cslinux1:~} head -n 5 /etc/passwd
+root:x:0:0:root:/root:/bin/bash
+bin:x:1:1:bin:/bin:/sbin/nologin
+daemon:x:2:2:daemon:/sbin:/sbin/nologin
+adm:x:3:4:adm:/var/adm:/sbin/nologin
+lp:x:4:7:lp:/var/spool/lpd:/sbin/nologin
+{cslinux1:~} tail -n 8 /etc/passwd
+nm-openconnect:x:234:1236:NetworkManager user for OpenConnect:/:/sbin/nologin
+nm-openvpn:x:233:980:Default user for running openvpn spawned by NetworkManager:/:/sbin/nologin
+saned:x:232:978:SANE scanner daemon user:/usr/share/sane:/sbin/nologin
+gluster:x:231:1429:GlusterFS daemons:/run/gluster:/sbin/nologin
+cssoft:x:41:41:Mr. CS Soft:/:/sbin/nologin
+cockpit-ws:x:230:225:User for cockpit-ws:/nonexisting:/sbin/nologin
+telegraf:x:229:977::/etc/telegraf:/bin/false
+tcsnac:x:901:1003:TCS NAC Service Account:/private/tcsnac:/bin/bash
+{cslinux1:~} # A builtin is a command that is implemented within the shell itself not a seperate program
+{cslinux1:~} # Builtins differ from utilities in that they run directly inside the shell process while utilities are external programs
+{cslinux1:~} # Builtins are usually faster and essential for shell operation (like cd, echo, pwd)
+{cslinux1:~} man builtin
+{cslinux1:~}
+{cslinux1:~} pwd
+/home/010/j/jt/jtk230002
+{cslinux1:~} echo hi there
+hi there
+{cslinux1:~} echo hi there
+hi there
+{cslinux1:~} echo hello there
+hello there
+{cslinux1:~} ls /usr/bin/un*
+/usr/bin/unalias        /usr/bin/units_cur    /usr/bin/unoconv
+/usr/bin/uname          /usr/bin/unix2dos     /usr/bin/unopkg
+/usr/bin/uncompress     /usr/bin/unix2mac     /usr/bin/unpack200
+/usr/bin/unexpand       /usr/bin/unix-lpr.sh  /usr/bin/unshare
+/usr/bin/unicode_start  /usr/bin/unlink       /usr/bin/unwrapdiff
+/usr/bin/unicode_stop   /usr/bin/unlz4        /usr/bin/unxz
+/usr/bin/uniq           /usr/bin/unlzma       /usr/bin/unzip
+/usr/bin/units          /usr/bin/unmunch      /usr/bin/unzipsfx
+{cslinux1:~} ls /usr/bin/*ab*
+/usr/bin/ab
+/usr/bin/abrt-action-analyze-backtrace
+/usr/bin/abrt-action-analyze-c
+/usr/bin/abrt-action-analyze-ccpp-local
+/usr/bin/abrt-action-analyze-core
+/usr/bin/abrt-action-analyze-java
+/usr/bin/abrt-action-analyze-oops
+/usr/bin/abrt-action-analyze-python
+/usr/bin/abrt-action-analyze-vmcore
+/usr/bin/abrt-action-analyze-vulnerability
+/usr/bin/abrt-action-analyze-xorg
+/usr/bin/abrt-action-check-oops-for-hw-error
+/usr/bin/abrt-action-generate-backtrace
+/usr/bin/abrt-action-generate-core-backtrace
+/usr/bin/abrt-action-install-debuginfo
+/usr/bin/abrt-action-list-dsos
+/usr/bin/abrt-action-notify
+/usr/bin/abrt-action-perform-ccpp-analysis
+/usr/bin/abrt-action-save-kernel-data
+/usr/bin/abrt-action-save-package-data
+/usr/bin/abrt-action-trim-files
+/usr/bin/abrt-applet
+/usr/bin/abrt-cli
+/usr/bin/abrt-dump-oops
+/usr/bin/abrt-dump-xorg
+/usr/bin/abrt-handle-upload
+/usr/bin/abrt-merge-pstoreoops
+/usr/bin/abrt-retrace-client
+/usr/bin/abrt-watch-log
+/usr/bin/abs2rel
+/usr/bin/akonadi_kabc_resource
+/usr/bin/alsabat
+/usr/bin/baobab
+/usr/bin/crontab
+/usr/bin/Enable-iDRACAccessHostRoute
+/usr/bin/Enable-iDRACSNMPTrap.sh
+/usr/bin/gnome-abrt
+/usr/bin/grub2-render-label
+/usr/bin/ibus-table-createdb
+/usr/bin/iptables-xml
+/usr/bin/kabc2mutt
+/usr/bin/kabcclient
+/usr/bin/mate-about
+/usr/bin/mate-about-me
+/usr/bin/mlabel
+/usr/bin/onto2vocabularyclass
+/usr/bin/pamtable
+/usr/bin/pgmabel
+/usr/bin/pmloglabel
+/usr/bin/ppmlabel
+/usr/bin/psfaddtable
+/usr/bin/psfgettable
+/usr/bin/psfstriptable
+/usr/bin/psfxtable
+/usr/bin/scl_enabled
+/usr/bin/slabinfo
+/usr/bin/slabtop
+/usr/bin/snmptable
+/usr/bin/system-config-abrt
+/usr/bin/tabs
+/usr/bin/telepathy-gabble-xmpp-console
+/usr/bin/update-desktop-database
+/usr/bin/update-mime-database
+/usr/bin/urlgrabber
+/usr/bin/xserver-sdk-abi-requires
+{cslinux1:~} ls /usr/bin/u*
+/usr/bin/ucs2any           /usr/bin/unpack200
+/usr/bin/ucx_info          /usr/bin/unshare
+/usr/bin/ucx_perftest      /usr/bin/unwrapdiff
+/usr/bin/ucx_read_profile  /usr/bin/unxz
+/usr/bin/udevadm           /usr/bin/unzip
+/usr/bin/udisksctl         /usr/bin/unzipsfx
+/usr/bin/uic3              /usr/bin/update-ca-trust
+/usr/bin/uic-qt4           /usr/bin/updatedb
+/usr/bin/uil               /usr/bin/update-desktop-database
+/usr/bin/ul                /usr/bin/update-gtk-immodules
+/usr/bin/ulockmgr_server   /usr/bin/update-mime-database
+/usr/bin/umask             /usr/bin/updmap
+/usr/bin/umount            /usr/bin/updmap-sys
+/usr/bin/unalias           /usr/bin/upower
+/usr/bin/uname             /usr/bin/uptime
+/usr/bin/uncompress        /usr/bin/urlgrabber
+/usr/bin/unexpand          /usr/bin/usb-devices
+/usr/bin/unicode_start     /usr/bin/usbhid-dump
+/usr/bin/unicode_stop      /usr/bin/userformat
+/usr/bin/uniq              /usr/bin/userinfo
+/usr/bin/units             /usr/bin/usermount
+/usr/bin/units_cur         /usr/bin/userpasswd
+/usr/bin/unix2dos          /usr/bin/users
+/usr/bin/unix2mac          /usr/bin/usleep
+/usr/bin/unix-lpr.sh       /usr/bin/usx2yloader
+/usr/bin/unlink            /usr/bin/utmpdump
+/usr/bin/unlz4             /usr/bin/uuclient
+/usr/bin/unlzma            /usr/bin/uuidgen
+/usr/bin/unmunch           /usr/bin/uxterm
+/usr/bin/unoconv           /usr/bin/uz
+/usr/bin/unopkg
+{cslinux1:~} ls/usr/bin/un*
+-bash: ls/usr/bin/un*: No such file or directory
+{cslinux1:~} ls /usr/bin/un*
+/usr/bin/unalias        /usr/bin/units_cur    /usr/bin/unoconv
+/usr/bin/uname          /usr/bin/unix2dos     /usr/bin/unopkg
+/usr/bin/uncompress     /usr/bin/unix2mac     /usr/bin/unpack200
+/usr/bin/unexpand       /usr/bin/unix-lpr.sh  /usr/bin/unshare
+/usr/bin/unicode_start  /usr/bin/unlink       /usr/bin/unwrapdiff
+/usr/bin/unicode_stop   /usr/bin/unlz4        /usr/bin/unxz
+/usr/bin/uniq           /usr/bin/unlzma       /usr/bin/unzip
+/usr/bin/units          /usr/bin/unmunch      /usr/bin/unzipsfx
+{cslinux1:~} ls /usr/bin/?
+/usr/bin/[  /usr/bin/w  /usr/bin/X
+{cslinux1:~} ls ~/.bash*
+/home/010/j/jt/jtk230002/.bash_history  /home/010/j/jt/jtk230002/.bashrc
+/home/010/j/jt/jtk230002/.bash_profile
+{cslinux1:~}

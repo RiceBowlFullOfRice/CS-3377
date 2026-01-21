@@ -1,0 +1,166 @@
+login as: jtk230002
+Pre-authentication banner message from server:
+|                       University of Texas at Dallas
+|                       Department of Computer Science
+|
+|                 Use of UTD Information Systems is subject to
+|           the UTD Information Security and Acceptable Use Policy.
+|
+|   Pursuant to Texas Administrative Code 202:
+|   (1) Unauthorized use is prohibited;
+|   (2) Usage may be subject to security testing and monitoring;
+|   (3) Misuse is subject to criminal prosecution; and
+|   (4) No expectation of privacy except as otherwise provided by applicable
+|       privacy laws.
+|
+|        ATTENTION: utdnetid != utdnetid@utdallas.edu (UTD != Google!)
+|
+|    Just use utdnetid, and for the love of programming, STOP USING ALL CAPS!
+|
+|   [[NOTE: All CS Graduate Students should use csgrads1.utdallas.edu      ]]
+|   [[   If you are a CS Graduate Student, you cannot logon to this server.]]
+|
+|
+|  ***** This system will require a connection to the GlobalProtect VPN startin
+> g
+|  on the following dates:
+|
+|  cslinux1.utdallas.edu - June 15, 2020
+|  cslinux2.utdallas.edu - June 22, 2020
+|
+|  ***** GlobalProtect VPN Instructions: https://www.utdallas.edu/oit/howto/vpn
+> /
+|
+End of banner message from server
+Keyboard-interactive authentication prompts from server:
+End of keyboard-interactive prompts from server
+    ┌──────────────────────────────────────────────────────────────────────┐
+    │                 • MobaXterm Personal Edition v25.2 •                 │
+    │               (SSH client, X server and network tools)               │
+    │                                                                      │
+    │ ⮞ SSH session to jtk230002@cslinux1.utdallas.edu                     │
+    │   • Direct SSH      :  ✓                                             │
+    │   • SSH compression :  ✓                                             │
+    │   • SSH-browser     :  ✓                                             │
+    │   • X11-forwarding  :  ✓  (remote display is forwarded through SSH)  │
+    │                                                                      │
+    │ ⮞ For more info, ctrl+click on help or visit our website.            │
+    └──────────────────────────────────────────────────────────────────────┘
+
+Last login: Thu Oct  2 18:38:43 2025 from 10.150.182.146
+
+                       ***---***---***---***---***---***
+                    csgrads1.utdallas.edu - CentOS Linux 7.9
+                 --All CS Graduate Students should use csgrads1--
+                      cs1.utdallas.edu - CentOS Linux 7.9
+                      cs2.utdallas.edu - CentOS Linux 7.9
+                       ***---***---***---***---***---***
+
+This system is for use by CS students who need a general purpose Linux system
+to complete homework assignments.  Computationally or resource intensive
+simulations will be throttled automatically.
+
+Thank you,
+CS Lab Manager
+cs-labs@utdallas.edu
+
+               /scratch disk space can be used for temporary files.
+      All files within /scratch will be erased on a regular basis (Sunday 0300).
+
+
+{cslinux1:~}
+{cslinux1:~} nano all
+{cslinux1:~} chmod +x all
+{cslinux1:~} ./all
+Program name: ./all
+Number of arguments: 0
+Arguments:
+{cslinux1:~} ./all one
+Program name: ./all
+Number of arguments: 1
+Arguments: one
+{cslinux1:~} ./all one two three four five
+Program name: ./all
+Number of arguments: 5
+Arguments: one two three four five
+{cslinux1:~} ls -s all linkto
+ls: cannot access linkto: No such file or directory
+24 all
+{cslinux1:~} ./linkto foo bar
+-bash: ./linkto: No such file or directory
+{cslinux1:~} ln -s all linkto
+{cslinux1:~} ./linkto foo bar
+Program name: ./linkto
+Number of arguments: 2
+Arguments: foo bar
+{cslinux1:~} nano myname
+{cslinux1:~} chmod +x myname
+{cslinux1:~} ./myname
+Enter your name: Jason Kam
+Hello Jason Kam
+{cslinux1:~} nano myname2
+{cslinux1:~} chmod +x myname2
+{cslinux1:~} ./myname2
+Enter your name: Jason
+./myname2: line 4: 22226../myname2: No such file or directory
+{cslinux1:~} nano myname2
+{cslinux1:~} cat 12345./myname2
+cat: 12345./myname2: No such file or directory
+{cslinux1:~} nano myname2
+{cslinux1:~} ./myname2
+Enter your name: Kameraman
+./myname2: line 4: 23269../myname2: No such file or directory
+{cslinux1:~} nano looper
+{cslinux1:~} chmod +x looper
+{cslinux1:~} ./looper one two three
+one
+two
+three
+{cslinux1:~} nano looper 2
+{cslinux1:~} nano looper2
+{cslinux1:~} chmod +x looper2
+{cslinux1:~} ./looper2 a b c
+a
+b
+c
+{cslinux1:~} nano ifthen
+{cslinux1:~} chod +x ifthen
+bash: chod: command not found...
+{cslinux1:~} ./ifthen
+-bash: ./ifthen: Permission denied
+{cslinux1:~} chmod +x ifthen
+{cslinux1:~} ./iften
+-bash: ./iften: No such file or directory
+{cslinux1:~} ./ifthen
+Input a string: hello
+You entered: hello
+{cslinux1:~} nano echomyvar
+{cslinux1:~} chmod +x echomyvar
+{cslinux1:~} echo $$
+19823
+{cslinux1:~} ./echomyvar
+The PID of this process is 24308
+The value of myvar is:
+{cslinux1:~} myvar="UTD Comets" ./echomyvar
+The PID of this process is 24423
+The value of myvar is: UTD Comets
+{cslinux1:~} myvar="Comet Power"
+{cslinux1:~} .echomyvar
+bash: .echomyvar: command not found...
+{cslinux1:~} ./echomyvar
+The PID of this process is 24543
+The value of myvar is:
+{cslinux1:~} export myvar
+{cslinux1:~} ./echomyvar
+The PID of this process is 24601
+The value of myvar is: Comet Power
+{cslinux1:~} export | grep myvar
+declare -x myvar="Comet Power"
+{cslinux1:~} export -n myvar
+{cslinux1:~} echo $myvar
+Comet Power
+{cslinux1:~} unset myvar
+{cslinux1:~} echo $myvar
+
+{cslinux1:~}
+	

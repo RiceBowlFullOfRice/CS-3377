@@ -1,0 +1,255 @@
+login as: jtk230002
+Pre-authentication banner message from server:
+|                       University of Texas at Dallas
+|                       Department of Computer Science
+|
+|                 Use of UTD Information Systems is subject to
+|           the UTD Information Security and Acceptable Use Policy.
+|
+|   Pursuant to Texas Administrative Code 202:
+|   (1) Unauthorized use is prohibited;
+|   (2) Usage may be subject to security testing and monitoring;
+|   (3) Misuse is subject to criminal prosecution; and
+|   (4) No expectation of privacy except as otherwise provided by applicable
+|       privacy laws.
+|
+|        ATTENTION: utdnetid != utdnetid@utdallas.edu (UTD != Google!)
+|
+|    Just use utdnetid, and for the love of programming, STOP USING ALL CAPS!
+|
+|   [[NOTE: All CS Graduate Students should use csgrads1.utdallas.edu      ]]
+|   [[   If you are a CS Graduate Student, you cannot logon to this server.]]
+|
+|
+|  ***** This system will require a connection to the GlobalProtect VPN startin
+> g
+|  on the following dates:
+|
+|  cslinux1.utdallas.edu - June 15, 2020
+|  cslinux2.utdallas.edu - June 22, 2020
+|
+|  ***** GlobalProtect VPN Instructions: https://www.utdallas.edu/oit/howto/vpn
+> /
+|
+End of banner message from server
+Keyboard-interactive authentication prompts from server:
+End of keyboard-interactive prompts from server
+    ┌──────────────────────────────────────────────────────────────────────┐
+    │                 • MobaXterm Personal Edition v25.2 •                 │
+    │               (SSH client, X server and network tools)               │
+    │                                                                      │
+    │ ⮞ SSH session to jtk230002@cslinux1.utdallas.edu                     │
+    │   • Direct SSH      :  ✓                                             │
+    │   • SSH compression :  ✓                                             │
+    │   • SSH-browser     :  ✓                                             │
+    │   • X11-forwarding  :  ✓  (remote display is forwarded through SSH)  │
+    │                                                                      │
+    │ ⮞ For more info, ctrl+click on help or visit our website.            │
+    └──────────────────────────────────────────────────────────────────────┘
+
+Last login: Mon Sep  8 18:28:25 2025 from 10.189.171.185
+
+                       ***---***---***---***---***---***
+                    csgrads1.utdallas.edu - CentOS Linux 7.9
+                 --All CS Graduate Students should use csgrads1--
+                      cs1.utdallas.edu - CentOS Linux 7.9
+                      cs2.utdallas.edu - CentOS Linux 7.9
+                       ***---***---***---***---***---***
+
+This system is for use by CS students who need a general purpose Linux system
+to complete homework assignments.  Computationally or resource intensive
+simulations will be throttled automatically.
+
+Thank you,
+CS Lab Manager
+cs-labs@utdallas.edu
+
+               /scratch disk space can be used for temporary files.
+      All files within /scratch will be erased on a regular basis (Sunday 0300).
+
+{cslinux1:~} mkdir activity02
+{cslinux1:~} mkdir cd activity02
+mkdir: cannot create directory ‘activity02’: File exists
+{cslinux1:~} cd activity02
+{cslinux1:~/activity02} pwd
+/home/010/j/jt/jtk230002/activity02
+{cslinux1:~/activity02} vim practice
+{cslinux1:~/activity02} vim practice
+This is a practice file.
+Second line of practice.
+Rice is Nice
+
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+"practice" 4L, 64C                                                                                                                          4,0-1         All
+{cslinux1:~/activity02} ls -l
+total 24
+-rw------- 1 jtk230002 sn 64 Sep  8 19:01 practice
+{cslinux1:~/activity02} ls -l practice
+-rw------- 1 jtk230002 sn 64 Sep  8 19:01 practice
+{cslinux1:~/activity02} cat practice
+This is a practice file.
+Second line of practice.
+Rice is Nice
+
+{cslinux1:~/activity02} cp practice practice02
+{cslinux1:~/activity02} ls -l practice*
+-rw------- 1 jtk230002 sn 64 Sep  8 19:01 practice
+-rw------- 1 jtk230002 sn 64 Sep  8 19:05 practice02
+{cslinux1:~/activity02} rm practice
+rm: remove regular file ‘practice’? yes
+{cslinux1:~/activity02} ls -l
+total 24
+-rw------- 1 jtk230002 sn 64 Sep  8 19:05 practice02
+{cslinux1:~/activity02} ls -l practice
+ls: cannot access practice: No such file or directory
+{cslinux1:~/activity02} cat practice
+cat: practice: No such file or directory
+{cslinux1:~/activity02} less /etc/services
+hostmon         5355/udp        llmnr           # hostmon uses TCP (nocol)
+canna           5680/tcp        auriga-router
+x11-ssh-offset  6010/tcp                        # SSH X11 forwarding offset
+xfs             7100/tcp        font-service    # X font server
+tircproxy       7666/tcp                        # Tircproxy
+webcache        8080/tcp        http-alt        # WWW caching service
+webcache        8080/udp        http-alt        # WWW caching service
+tproxy          8081/tcp        sunproxyadmin   # Transparent Proxy
+tproxy          8081/udp        sunproxyadmin   # Transparent Proxy
+jetdirect       9100/tcp        laserjet hplj hp-pdl-datastr pdl-datastream
+mandelspawn     9359/udp        mandelbrot      # network mandelbrot
+kamanda         10081/tcp       famdc           # amanda backup services (Kerberos)
+kamanda         10081/udp       famdc           # amanda backup services (Kerberos)
+amandaidx       10082/tcp                       # amanda backup services
+amidxtape       10083/tcp                       # amanda backup services
+isdnlog         20011/tcp                       # isdn logging system
+isdnlog         20011/udp                       # isdn logging system
+wnn4_Kr         22305/tcp       cis             # used by the kWnn package
+wnn4_Cn         22289/tcp                       # used by the cWnn package
+wnn4_Tw         22321/tcp                       # used by the tWnn package
+binkp           24554/tcp                       # Binkley
+binkp           24554/udp                       # Binkley
+canditv         24676/tcp                       # Canditv Message Service
+canditv         24676/udp                       # Canditv Message Service
+asp             27374/tcp                       # Address Search Protocol
+asp             27374/udp                       # Address Search Protocol
+tfido           60177/tcp                       # Ifmail
+tfido           60177/udp                       # Ifmail
+fido            60179/tcp                       # Ifmail
+fido            60179/udp                       # Ifmail
+
+
+# Updated additional list from IANA with all missing services 04/07/2008
+#spr-itunes      0/tcp   spl-itunes      # Shirt Pocket netTunes - no port allocated
+compressnet     2/tcp                   # Management Utility
+compressnet     2/udp                   # Management Utility
+#compressnet    3/tcp                   # Compression Process
+#compressnet    3/udp                   # Compression Process
+discard         9/sctp                  # Discard
+:
+{cslinux1:~/activity02} head /etc/services
+# /etc/services:
+# $Id: services,v 1.55 2013/04/14 ovasik Exp $
+#
+# Network services, Internet style
+# IANA services version: last updated 2013-04-10
+#
+# Note that it is presently the policy of IANA to assign a single well-known
+# port number for both TCP and UDP; hence, most entries here have two entries
+# even if the protocol doesn't support UDP operations.
+# Updated from RFC 1700, ``Assigned Numbers'' (October 1994).  Not all ports
+{cslinux1:~/activity02} tail /etc/services
+3gpp-cbsp       48049/tcp               # 3GPP Cell Broadcast Service Protocol
+isnetserv       48128/tcp               # Image Systems Network Services
+isnetserv       48128/udp               # Image Systems Network Services
+blp5            48129/tcp               # Bloomberg locator
+blp5            48129/udp               # Bloomberg locator
+com-bardac-dw   48556/tcp               # com-bardac-dw
+com-bardac-dw   48556/udp               # com-bardac-dw
+iqobject        48619/tcp               # iqobject
+iqobject        48619/udp               # iqobject
+matahari        49000/tcp               # Matahari Broker
+{cslinux1:~/activity02} hostname
+cslinux1.utdallas.edu
+{cslinux1:~/activity02} mv practice02 practicesave
+{cslinux1:~/activity02} ls -l practicesave
+-rw------- 1 jtk230002 sn 64 Sep  8 19:05 practicesave
+{cslinux1:~/activity02} grep 'practice' practicesave
+This is a practice file.
+Second line of practice.
+{cslinux1:~/activity02} vim days
+{cslinux1:~/activity02} cat days
+Monday
+Tuesday
+Wednesday
+Thursday
+Friday
+Saturday
+Sunday
+
+{cslinux1:~/activity02} sort days
+
+Friday
+Monday
+Saturday
+Sunday
+Thursday
+Tuesday
+Wednesday
+{cslinux1:~/activity02} sort days > days_sorted
+{cslinux1:~/activity02} cat days_sorted
+
+Friday
+Monday
+Saturday
+Sunday
+Thursday
+Tuesday
+Wednesday
+{cslinux1:~/activity02} file days
+days: ASCII text
+{cslinux1:~/activity02} file /etc/* | head
+/etc/\:                                ASCII text
+/etc/1:                                ASCII text
+/etc/a2ps:                             directory
+/etc/a2ps.cfg:                         ASCII text
+/etc/a2ps-site.cfg:                    ASCII text
+/etc/abrt:                             directory
+/etc/acpi:                             directory
+/etc/adjtime:                          ASCII text
+/etc/akonadi:                          directory
+/etc/aliases:                          ASCII text
+{cslinux1:~/activity02}
+

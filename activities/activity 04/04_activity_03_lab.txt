@@ -1,0 +1,701 @@
+login as: jtk230002
+Pre-authentication banner message from server:
+|                       University of Texas at Dallas
+|                       Department of Computer Science
+|
+|                 Use of UTD Information Systems is subject to
+|           the UTD Information Security and Acceptable Use Policy.
+|
+|   Pursuant to Texas Administrative Code 202:
+|   (1) Unauthorized use is prohibited;
+|   (2) Usage may be subject to security testing and monitoring;
+|   (3) Misuse is subject to criminal prosecution; and
+|   (4) No expectation of privacy except as otherwise provided by applicable
+|       privacy laws.
+|
+|        ATTENTION: utdnetid != utdnetid@utdallas.edu (UTD != Google!)
+|
+|    Just use utdnetid, and for the love of programming, STOP USING ALL CAPS!
+|
+|   [[NOTE: All CS Graduate Students should use csgrads1.utdallas.edu      ]]
+|   [[   If you are a CS Graduate Student, you cannot logon to this server.]]
+|
+|
+|  ***** This system will require a connection to the GlobalProtect VPN startin
+> g
+|  on the following dates:
+|
+|  cslinux1.utdallas.edu - June 15, 2020
+|  cslinux2.utdallas.edu - June 22, 2020
+|
+|  ***** GlobalProtect VPN Instructions: https://www.utdallas.edu/oit/howto/vpn
+> /
+|
+End of banner message from server
+Keyboard-interactive authentication prompts from server:
+End of keyboard-interactive prompts from server
+    ┌──────────────────────────────────────────────────────────────────────┐
+    │                 • MobaXterm Personal Edition v25.2 •                 │
+    │               (SSH client, X server and network tools)               │
+    │                                                                      │
+    │ ⮞ SSH session to jtk230002@cslinux1.utdallas.edu                     │
+    │   • Direct SSH      :  ✓                                             │
+    │   • SSH compression :  ✓                                             │
+    │   • SSH-browser     :  ✓                                             │
+    │   • X11-forwarding  :  ✓  (remote display is forwarded through SSH)  │
+    │                                                                      │
+    │ ⮞ For more info, ctrl+click on help or visit our website.            │
+    └──────────────────────────────────────────────────────────────────────┘
+
+Last login: Thu Oct  2 18:28:08 2025 from 10.150.182.146
+
+                       ***---***---***---***---***---***
+                    csgrads1.utdallas.edu - CentOS Linux 7.9
+                 --All CS Graduate Students should use csgrads1--
+                      cs1.utdallas.edu - CentOS Linux 7.9
+                      cs2.utdallas.edu - CentOS Linux 7.9
+                       ***---***---***---***---***---***
+
+This system is for use by CS students who need a general purpose Linux system
+to complete homework assignments.  Computationally or resource intensive
+simulations will be throttled automatically.
+
+Thank you,
+CS Lab Manager
+cs-labs@utdallas.edu
+
+               /scratch disk space can be used for temporary files.
+      All files within /scratch will be erased on a regular basis (Sunday 0300).
+
+{cslinux1:~} head /etc/services
+# /etc/services:
+# $Id: services,v 1.55 2013/04/14 ovasik Exp $
+#
+# Network services, Internet style
+# IANA services version: last updated 2013-04-10
+#
+# Note that it is presently the policy of IANA to assign a single well-known
+# port number for both TCP and UDP; hence, most entries here have two entries
+# even if the protocol doesn't support UDP operations.
+# Updated from RFC 1700, ``Assigned Numbers'' (October 1994).  Not all ports
+{cslinux1:~} ls /etc
+\                               localtime
+1                               login.defs
+a2ps                            login.defs.rpmnew
+a2ps.cfg                        logrotate.conf
+a2ps-site.cfg                   logrotate.d
+abrt                            logwatch
+acpi                            lsb-release.d
+adjtime                         lsm
+akonadi                         lvm
+aliases                         lynx.cfg
+aliases.db                      lynx.lss
+aliases.rpmnew                  lynx-site.cfg
+alsa                            machine-id
+alternatives                    magic
+anacrontab                      mailcap
+ant.conf                        mail.rc
+ant.d                           makedumpfile.conf.sample
+asound.conf                     man_db.conf
+at.deny                         mate-settings-daemon
+audisp                          maven
+audit                           mfs
+auto.direct                     mime.types
+auto.direct.170106              mke2fs.conf
+autofs.conf                     modprobe.d
+autofs_ldap_auth.conf           modulefiles
+auto.master                     modules-load.d
+auto.master._20220314-163753    motd
+auto.master._20230106-153909    motd_05-10-2016
+auto.master._20230124-093436    motd.160525
+auto.master._20250930-153606    motd.d
+auto.master._before_ipa_client  mtab
+auto.master.d                   mtools.conf
+auto.master.orig                multipath
+auto.misc                       my.cnf
+auto.net                        my.cnf.d
+auto.smb                        nanorc
+avahi                           netconfig
+bash_completion.d               NetworkManager
+bashrc                          networks
+binfmt.d                        nfs.conf
+bluetooth                       nfsmount.conf
+bonobo-activation               nscd.conf
+brltty                          nslcd.conf
+brltty.conf                     nsswitch.conf
+centos-release                  nsswitch.conf._20220314-163753
+centos-release-upstream         nsswitch.conf._20230106-153909
+certmonger                      nsswitch.conf._20230124-093436
+cgconfig.conf                   nsswitch.conf._20250930-153606
+cgconfig.d                      nsswitch.conf.bak
+cgrules.conf                    nsswitch.conf._before_ipa_client
+cgsnapshot_blacklist.conf       nsswitch.conf.ipabkp
+chkconfig.d                     nsswitch.conf.orig
+chrony.conf                     nsswitch.conf.rpmnew
+chrony.conf.rpmnew              ntp
+chrony.keys                     ntp.conf
+chrony.keys.rpmnew              numad.conf
+cifs-utils                      odbcinst.ini
+cockpit                         oddjob
+cron.d                          oddjobd.conf
+cron.daily                      oddjobd.conf.d
+cron.deny                       omreg.cfg
+cron.hourly                     omreg.ini
+cron.monthly                    openldap
+crontab                         openmpi-x86_64
+cron.weekly                     openvpn
+crypttab                        openwsman
+csh.cshrc                       opt
+csh.login                       os-release
+cups                            PackageKit
+cupshelpers                     pam.d
+dbus-1                          papersize
+dconf                           passwd
+default                         passwd-
+depmod.d                        passwd.161006
+dhcp                            pbm2ppa.conf
+DIR_COLORS                      pcp
+DIR_COLORS.256color             pcp.conf
+DIR_COLORS.lightbgcolor         pcp.env
+dleyna-server-service.conf      Pegasus
+dnsmasq.conf                    php.d
+dnsmasq.d                       php.ini
+dracut.conf                     pinforc
+dracut.conf.d                   pkcs11
+e2fsck.conf                     pki
+edac                            plymouth
+egl                             pm
+elinks.conf                     pnm2ppa.conf
+enscript.cfg                    polkit-1
+environment                     popt.d
+ethertypes                      portreserve
+exports                         postfix
+exports.d                       ppp
+extlinux.conf                   prelink.conf
+fail2ban                        prelink.conf.d
+favicon.png                     printcap
+fcoe                            profile
+festival                        profile.d
+filesystems                     protocols
+filezilla                       pulse
+firefox                         purple
+firewalld                       python
+flatpak                         qemu-ga
+fonts                           qemu-kvm
+foomatic                        radvd.conf
+fprintd.conf                    rc0.d
+fstab                           rc1.d
+fuse.conf                       rc2.d
+fwupd                           rc3.d
+gconf                           rc4.d
+gcrypt                          rc5.d
+gdbinit                         rc6.d
+gdbinit.d                       rc.d
+gdm                             rc.local
+geoclue                         rdma
+GeoIP.conf                      redhat-lsb
+ghostscript                     redhat-release
+gimp                            request-key.conf
+glvnd                           request-key.d
+gnome-vfs-2.0                   resolv.conf
+gnupg                           resolv.conf.save
+GREP_COLORS                     rpc
+groff                           rpm
+group                           rsyncd.conf
+group-                          rsyslog.conf
+grub2.cfg                       rsyslog.d
+grub.d                          rwtab
+gshadow                         rwtab.d
+gshadow-                        samba
+gss                             sane.d
+gssproxy                        sasl2
+hba.conf                        scl
+hba.conf.010518-21_37_10.bak    screenrc
+hba.conf.010919-12_58_44.bak    securetty
+hba.conf.013119-17_52_52.bak    security
+hba.conf.020119-09_31_23.bak    selinux
+hba.conf.020419-06_18_42.bak    services
+hba.conf.031218-10_35_58.bak    sestatus.conf
+hba.conf.050918-10_36_17.bak    setroubleshoot
+hba.conf.051018-11_34_42.bak    setuptool.d
+hba.conf.051319-13_47_57.bak    sgml
+hba.conf.051719-14_42_48.bak    shadow
+hba.conf.060418-15_45_59.bak    shadow-
+hba.conf.060419-16_58_28.bak    shells
+hba.conf.061418-09_28_20.bak    shells.rpmnew
+hba.conf.081318-11_45_04.bak    skel
+hba.conf.110718-16_59_33.bak    slp.conf
+hba.conf.121918-08_02_10.bak    slp.spi
+highlight                       smartmontools
+host.conf                       snmp
+hostname                        sos.conf
+hosts                           sound
+hosts.allow                     speech-dispatcher
+hosts.deny                      ssh
+hp                              ssl
+html2psrc                       sssd
+idmapd.conf                     statetab
+idmapd.conf._bak                statetab.d
+idmapd.conf.ipabkp              subgid
+ImageMagick-6                   subuid
+init.d                          subversion
+inittab                         sudo.conf
+inputrc                         sudoers
+ipa                             sudoers.d
+iproute2                        sudoers.lecture
+ipsec.conf                      sudoers.rpmnew
+ipsec.d                         sudo-ldap.conf
+ipsec.secrets                   sysconfig
+iscsi                           sysctl.conf
+issue                           sysctl.conf.rpmnew
+issue.181018                    sysctl.d
+issue.d                         systemd
+issue.net                       system-release
+issue.net.ORIG                  system-release-cpe
+issue.NEW                       target
+issue.ORIG                      tcsd.conf
+java                            telegraf
+jvm                             terminfo
+jvm-commmon                     tmpfiles.d
+jwhois.conf                     Trolltech.conf
+kde                             trusted-key.key
+kde4rc                          tuned
+kderc                           udev
+kdump.conf                      udisks2
+kdump.conf.rpmnew               unbound
+kernel                          updatedb.conf
+krb5.conf                       UPower
+krb5.conf._20220314-163753      vconsole.conf
+krb5.conf._20230106-153909      vimrc
+krb5.conf._20230124-093436      virc
+krb5.conf._20250930-153606      virtuoso
+krb5.conf._bak                  vmware-tools
+krb5.conf._before_ipa_client    vpnc
+krb5.conf.d                     wgetrc
+krb5.conf.ipabkp                wpa_supplicant
+krb5.keytab                     X11
+ksmtuned.conf                   xdg
+ksysguarddrc                    xinetd.conf
+latrace.d                       xinetd.d
+ld.so.cache                     xml
+ld.so.conf                      xrdb
+ld.so.conf.d                    yp.conf
+libaudit.conf                   yum
+libblockdev                     yum.conf
+libgda-5.0                      yumex.conf
+libibverbs.d                    yumex.profiles.conf
+libnl                           yum.repos.d
+libpaper.d                      zlogin
+libreport                       zlogout
+libuser.conf                    zprofile
+libvirt                         zshenv
+lightdm                         zshrc
+locale.conf
+{cslinux1:~} who
+uxg220005 pts/0        2025-10-02 15:27 (utdvpn-10-50-206-197.utdallas.edu)
+jtk230002 pts/1        2025-10-02 18:38 (10.150.182.146)
+pxg220067 pts/4        2025-10-02 17:38 (utdvpn-10-50-206-16.utdallas.edu)
+mxm230146 pts/6        2025-10-02 17:56 (utdvpn-10-50-178-163.utdallas.edu)
+mxb220041 pts/7        2025-10-02 17:29 (10.178.166.54)
+dal207602 pts/10       2025-10-02 16:27 (10.176.207.26)
+mxb220041 pts/11       2025-10-02 16:04 (10.169.168.93)
+kbm210003 pts/12       2025-10-02 17:56 (10.150.163.77)
+rmb220004 pts/13       2025-10-02 17:40 (utdvpn-10-50-178-190.utdallas.edu)
+pxg220067 pts/15       2025-10-02 17:06 (utdvpn-10-50-206-16.utdallas.edu)
+pxg220067 pts/16       2025-10-02 15:46 (utdvpn-10-50-206-16.utdallas.edu)
+hhs220000 pts/17       2025-10-02 18:16 (utdvpn-10-50-178-16.utdallas.edu)
+bre220001 pts/18       2025-10-02 17:46 (utdvpn-10-50-178-112.utdallas.edu)
+axk220274 pts/19       2025-10-02 18:17 (utdvpn-10-50-178-77.utdallas.edu)
+aph230007 pts/20       2025-10-02 18:20 (utdvpn-10-50-178-96.utdallas.edu)
+zac210001 pts/21       2025-10-02 15:49 (10.176.218.0)
+pxg220067 pts/23       2025-10-02 17:12 (utdvpn-10-50-206-16.utdallas.edu)
+nqt230000 pts/33       2025-10-02 16:06 (utdvpn-10-50-178-143.utdallas.edu)
+{cslinux1:~} date
+Thu Oct  2 18:39:04 CDT 2025
+{cslinux1:~} date
+Thu Oct  2 18:39:12 CDT 2025
+{cslinux1:~} history | tail -10
+   36  ls
+   37  ./cptobak "my file"
+   38  nano cptobak
+   39  ./cptobak "my file"
+   40  ls
+   41  head /etc/services
+   42  ls /etc
+   43  who
+   44  date
+   45  history | tail -10
+{cslinux1:~} !36
+ls
+?                           biglist.out  days       my file      short.save
+act3                        cd           first      my file.bak  shrot
+act3.txt                    ch4lab2      first.bak  perl5
+activity-01_ch2_lab_0l.txt  comet.txt    kkkk       public_html
+activity02                  cptob        lab2.sh    shor
+acts                        cptobak      ls.out     short
+{cslinux1:~} !42
+ls /etc
+\                               localtime
+1                               login.defs
+a2ps                            login.defs.rpmnew
+a2ps.cfg                        logrotate.conf
+a2ps-site.cfg                   logrotate.d
+abrt                            logwatch
+acpi                            lsb-release.d
+adjtime                         lsm
+akonadi                         lvm
+aliases                         lynx.cfg
+aliases.db                      lynx.lss
+aliases.rpmnew                  lynx-site.cfg
+alsa                            machine-id
+alternatives                    magic
+anacrontab                      mailcap
+ant.conf                        mail.rc
+ant.d                           makedumpfile.conf.sample
+asound.conf                     man_db.conf
+at.deny                         mate-settings-daemon
+audisp                          maven
+audit                           mfs
+auto.direct                     mime.types
+auto.direct.170106              mke2fs.conf
+autofs.conf                     modprobe.d
+autofs_ldap_auth.conf           modulefiles
+auto.master                     modules-load.d
+auto.master._20220314-163753    motd
+auto.master._20230106-153909    motd_05-10-2016
+auto.master._20230124-093436    motd.160525
+auto.master._20250930-153606    motd.d
+auto.master._before_ipa_client  mtab
+auto.master.d                   mtools.conf
+auto.master.orig                multipath
+auto.misc                       my.cnf
+auto.net                        my.cnf.d
+auto.smb                        nanorc
+avahi                           netconfig
+bash_completion.d               NetworkManager
+bashrc                          networks
+binfmt.d                        nfs.conf
+bluetooth                       nfsmount.conf
+bonobo-activation               nscd.conf
+brltty                          nslcd.conf
+brltty.conf                     nsswitch.conf
+centos-release                  nsswitch.conf._20220314-163753
+centos-release-upstream         nsswitch.conf._20230106-153909
+certmonger                      nsswitch.conf._20230124-093436
+cgconfig.conf                   nsswitch.conf._20250930-153606
+cgconfig.d                      nsswitch.conf.bak
+cgrules.conf                    nsswitch.conf._before_ipa_client
+cgsnapshot_blacklist.conf       nsswitch.conf.ipabkp
+chkconfig.d                     nsswitch.conf.orig
+chrony.conf                     nsswitch.conf.rpmnew
+chrony.conf.rpmnew              ntp
+chrony.keys                     ntp.conf
+chrony.keys.rpmnew              numad.conf
+cifs-utils                      odbcinst.ini
+cockpit                         oddjob
+cron.d                          oddjobd.conf
+cron.daily                      oddjobd.conf.d
+cron.deny                       omreg.cfg
+cron.hourly                     omreg.ini
+cron.monthly                    openldap
+crontab                         openmpi-x86_64
+cron.weekly                     openvpn
+crypttab                        openwsman
+csh.cshrc                       opt
+csh.login                       os-release
+cups                            PackageKit
+cupshelpers                     pam.d
+dbus-1                          papersize
+dconf                           passwd
+default                         passwd-
+depmod.d                        passwd.161006
+dhcp                            pbm2ppa.conf
+DIR_COLORS                      pcp
+DIR_COLORS.256color             pcp.conf
+DIR_COLORS.lightbgcolor         pcp.env
+dleyna-server-service.conf      Pegasus
+dnsmasq.conf                    php.d
+dnsmasq.d                       php.ini
+dracut.conf                     pinforc
+dracut.conf.d                   pkcs11
+e2fsck.conf                     pki
+edac                            plymouth
+egl                             pm
+elinks.conf                     pnm2ppa.conf
+enscript.cfg                    polkit-1
+environment                     popt.d
+ethertypes                      portreserve
+exports                         postfix
+exports.d                       ppp
+extlinux.conf                   prelink.conf
+fail2ban                        prelink.conf.d
+favicon.png                     printcap
+fcoe                            profile
+festival                        profile.d
+filesystems                     protocols
+filezilla                       pulse
+firefox                         purple
+firewalld                       python
+flatpak                         qemu-ga
+fonts                           qemu-kvm
+foomatic                        radvd.conf
+fprintd.conf                    rc0.d
+fstab                           rc1.d
+fuse.conf                       rc2.d
+fwupd                           rc3.d
+gconf                           rc4.d
+gcrypt                          rc5.d
+gdbinit                         rc6.d
+gdbinit.d                       rc.d
+gdm                             rc.local
+geoclue                         rdma
+GeoIP.conf                      redhat-lsb
+ghostscript                     redhat-release
+gimp                            request-key.conf
+glvnd                           request-key.d
+gnome-vfs-2.0                   resolv.conf
+gnupg                           resolv.conf.save
+GREP_COLORS                     rpc
+groff                           rpm
+group                           rsyncd.conf
+group-                          rsyslog.conf
+grub2.cfg                       rsyslog.d
+grub.d                          rwtab
+gshadow                         rwtab.d
+gshadow-                        samba
+gss                             sane.d
+gssproxy                        sasl2
+hba.conf                        scl
+hba.conf.010518-21_37_10.bak    screenrc
+hba.conf.010919-12_58_44.bak    securetty
+hba.conf.013119-17_52_52.bak    security
+hba.conf.020119-09_31_23.bak    selinux
+hba.conf.020419-06_18_42.bak    services
+hba.conf.031218-10_35_58.bak    sestatus.conf
+hba.conf.050918-10_36_17.bak    setroubleshoot
+hba.conf.051018-11_34_42.bak    setuptool.d
+hba.conf.051319-13_47_57.bak    sgml
+hba.conf.051719-14_42_48.bak    shadow
+hba.conf.060418-15_45_59.bak    shadow-
+hba.conf.060419-16_58_28.bak    shells
+hba.conf.061418-09_28_20.bak    shells.rpmnew
+hba.conf.081318-11_45_04.bak    skel
+hba.conf.110718-16_59_33.bak    slp.conf
+hba.conf.121918-08_02_10.bak    slp.spi
+highlight                       smartmontools
+host.conf                       snmp
+hostname                        sos.conf
+hosts                           sound
+hosts.allow                     speech-dispatcher
+hosts.deny                      ssh
+hp                              ssl
+html2psrc                       sssd
+idmapd.conf                     statetab
+idmapd.conf._bak                statetab.d
+idmapd.conf.ipabkp              subgid
+ImageMagick-6                   subuid
+init.d                          subversion
+inittab                         sudo.conf
+inputrc                         sudoers
+ipa                             sudoers.d
+iproute2                        sudoers.lecture
+ipsec.conf                      sudoers.rpmnew
+ipsec.d                         sudo-ldap.conf
+ipsec.secrets                   sysconfig
+iscsi                           sysctl.conf
+issue                           sysctl.conf.rpmnew
+issue.181018                    sysctl.d
+issue.d                         systemd
+issue.net                       system-release
+issue.net.ORIG                  system-release-cpe
+issue.NEW                       target
+issue.ORIG                      tcsd.conf
+java                            telegraf
+jvm                             terminfo
+jvm-commmon                     tmpfiles.d
+jwhois.conf                     Trolltech.conf
+kde                             trusted-key.key
+kde4rc                          tuned
+kderc                           udev
+kdump.conf                      udisks2
+kdump.conf.rpmnew               unbound
+kernel                          updatedb.conf
+krb5.conf                       UPower
+krb5.conf._20220314-163753      vconsole.conf
+krb5.conf._20230106-153909      vimrc
+krb5.conf._20230124-093436      virc
+krb5.conf._20250930-153606      virtuoso
+krb5.conf._bak                  vmware-tools
+krb5.conf._before_ipa_client    vpnc
+krb5.conf.d                     wgetrc
+krb5.conf.ipabkp                wpa_supplicant
+krb5.keytab                     X11
+ksmtuned.conf                   xdg
+ksysguarddrc                    xinetd.conf
+latrace.d                       xinetd.d
+ld.so.cache                     xml
+ld.so.conf                      xrdb
+ld.so.conf.d                    yp.conf
+libaudit.conf                   yum
+libblockdev                     yum.conf
+libgda-5.0                      yumex.conf
+libibverbs.d                    yumex.profiles.conf
+libnl                           yum.repos.d
+libpaper.d                      zlogin
+libreport                       zlogout
+libuser.conf                    zprofile
+libvirt                         zshenv
+lightdm                         zshrc
+locale.conf
+{cslinux1:~} !-2
+ls
+?                           biglist.out  days       my file      short.save
+act3                        cd           first      my file.bak  shrot
+act3.txt                    ch4lab2      first.bak  perl5
+activity-01_ch2_lab_0l.txt  comet.txt    kkkk       public_html
+activity02                  cptob        lab2.sh    shor
+acts                        cptobak      ls.out     short
+{cslinux1:~} !-1
+ls
+?                           biglist.out  days       my file      short.save
+act3                        cd           first      my file.bak  shrot
+act3.txt                    ch4lab2      first.bak  perl5
+activity-01_ch2_lab_0l.txt  comet.txt    kkkk       public_html
+activity02                  cptob        lab2.sh    shor
+acts                        cptobak      ls.out     short
+{cslinux1:~} !-4
+history | tail -10
+   40  ls
+   41  head /etc/services
+   42  ls /etc
+   43  who
+   44  date
+   45  history | tail -10
+   46  ls
+   47  ls /etc
+   48  ls
+   49  history | tail -10
+{cslinux1:~} !!
+history | tail -10
+   40  ls
+   41  head /etc/services
+   42  ls /etc
+   43  who
+   44  date
+   45  history | tail -10
+   46  ls
+   47  ls /etc
+   48  ls
+   49  history | tail -10
+{cslinux1:~} alias d='date'
+{cslinux1:~} d
+Thu Oct  2 18:41:23 CDT 2025
+{cslinux1:~} alias d
+alias d='date'
+{cslinux1:~} alias ls='ls -l'
+{cslinux1:~} ls
+total 832
+drwx--x--x 2 jtk230002 sn      0 Aug 28 13:34 ?
+drwx--x--x 2 jtk230002 sn      0 Aug 28 13:37 act3
+drwx--x--x 2 jtk230002 sn      0 Aug 28 13:37 act3.txt
+drwx--x--x 2 jtk230002 sn      0 Aug 28 13:34 activity-01_ch2_lab_0l.txt
+drwx--x--x 2 jtk230002 sn     81 Sep  8 19:16 activity02
+drwx--x--x 3 jtk230002 sn     20 Aug 28 14:00 acts
+-rw------- 1 jtk230002 sn 259452 Sep 22 15:26 biglist.out
+drwx--x--x 2 jtk230002 sn      0 Sep  8 18:57 cd
+drwx--x--x 2 jtk230002 sn     21 Sep 15 15:16 ch4lab2
+-rw------- 1 jtk230002 sn     20 Sep 22 15:22 comet.txt
+-rw------- 1 jtk230002 sn      1 Oct  2 18:31 cptob
+-rwx--x--x 1 jtk230002 sn     18 Oct  2 18:36 cptobak
+-rw------- 1 jtk230002 sn     57 Sep 22 15:24 days
+-rwx--x--x 1 jtk230002 sn     27 Oct  2 18:34 first
+-rwx--x--x 1 jtk230002 sn     27 Oct  2 18:35 first.bak
+-rw------- 1 jtk230002 sn      0 Sep  2 13:14 kkkk
+-rwx--x--x 1 jtk230002 sn    100 Oct  1 19:42 lab2.sh
+-rw------- 1 jtk230002 sn   2334 Sep 22 15:23 ls.out
+-rw------- 1 jtk230002 sn      0 Oct  2 18:35 my file
+-rw------- 1 jtk230002 sn      0 Oct  2 18:36 my file.bak
+drwxr-xr-x 2 jtk230002 sn      0 Aug 28 13:27 perl5
+drwx--x--x 2 jtk230002 sn      0 Apr 12  2024 public_html
+-rw------- 1 jtk230002 sn      0 Oct  2 17:32 shor
+-rwx--x--x 1 jtk230002 sn     24 Oct  2 18:30 short
+-rwx--x--x 1 jtk230002 sn     47 Oct  2 18:27 short.save
+-rw------- 1 jtk230002 sn      0 Oct  2 18:27 shrot
+{cslinux1:~} \ls
+?                           biglist.out  days       my file      short.save
+act3                        cd           first      my file.bak  shrot
+act3.txt                    ch4lab2      first.bak  perl5
+activity-01_ch2_lab_0l.txt  comet.txt    kkkk       public_html
+activity02                  cptob        lab2.sh    shor
+acts                        cptobak      ls.out     short
+{cslinux1:~} unalias ls
+{cslinux1:~} alias
+alias bye='logout'
+alias cls='clear'
+alias cp='cp -i'
+alias d='date'
+alias del='rm -i'
+alias egrep='egrep --color=auto'
+alias erase='rm -i'
+alias fgrep='fgrep --color=auto'
+alias fixlines='stty rows 24 cols 80;stty -tabs;export LINES=24'
+alias grep='grep --color=auto'
+alias help='man man'
+alias key='man -k'
+alias l.='ls -d .* --color=auto'
+alias la='ls -a'
+alias lc='ls -C'
+alias ldir='ls -l $* | grep "^d"'
+alias ll='ls -la'
+alias lo='logout'
+alias md='mkdir'
+alias mv='mv -i'
+alias open='chmod go+r'
+alias perlll='eval `perl -Mlocal::lib`'
+alias rd='rmdir'
+alias rm='rm -i'
+alias shut='chmod go-rwx'
+alias vi='vim'
+alias which='alias | /usr/bin/which --tty-only --read-alias --show-dot --show-tilde'
+{cslinux1:~} alias d='date'
+{cslinux1:~} alias ls='ls -l'
+{cslinux1:~} welcome() {echo "Welcome to my computer";}
+-bash: syntax error near unexpected token `{echo'
+{cslinux1:~} welcome() { echo "Welcome to my computer";}
+{cslinux1:~} welcome
+Welcome to my computer
+{cslinux1:~} long() { date; ls -l; }
+{cslinux1:~} long
+Thu Oct  2 18:44:15 CDT 2025
+total 832
+drwx--x--x 2 jtk230002 sn      0 Aug 28 13:34 ?
+drwx--x--x 2 jtk230002 sn      0 Aug 28 13:37 act3
+drwx--x--x 2 jtk230002 sn      0 Aug 28 13:37 act3.txt
+drwx--x--x 2 jtk230002 sn      0 Aug 28 13:34 activity-01_ch2_lab_0l.txt
+drwx--x--x 2 jtk230002 sn     81 Sep  8 19:16 activity02
+drwx--x--x 3 jtk230002 sn     20 Aug 28 14:00 acts
+-rw------- 1 jtk230002 sn 259452 Sep 22 15:26 biglist.out
+drwx--x--x 2 jtk230002 sn      0 Sep  8 18:57 cd
+drwx--x--x 2 jtk230002 sn     21 Sep 15 15:16 ch4lab2
+-rw------- 1 jtk230002 sn     20 Sep 22 15:22 comet.txt
+-rw------- 1 jtk230002 sn      1 Oct  2 18:31 cptob
+-rwx--x--x 1 jtk230002 sn     18 Oct  2 18:36 cptobak
+-rw------- 1 jtk230002 sn     57 Sep 22 15:24 days
+-rwx--x--x 1 jtk230002 sn     27 Oct  2 18:34 first
+-rwx--x--x 1 jtk230002 sn     27 Oct  2 18:35 first.bak
+-rw------- 1 jtk230002 sn      0 Sep  2 13:14 kkkk
+-rwx--x--x 1 jtk230002 sn    100 Oct  1 19:42 lab2.sh
+-rw------- 1 jtk230002 sn   2334 Sep 22 15:23 ls.out
+-rw------- 1 jtk230002 sn      0 Oct  2 18:35 my file
+-rw------- 1 jtk230002 sn      0 Oct  2 18:36 my file.bak
+drwxr-xr-x 2 jtk230002 sn      0 Aug 28 13:27 perl5
+drwx--x--x 2 jtk230002 sn      0 Apr 12  2024 public_html
+-rw------- 1 jtk230002 sn      0 Oct  2 17:32 shor
+-rwx--x--x 1 jtk230002 sn     24 Oct  2 18:30 short
+-rwx--x--x 1 jtk230002 sn     47 Oct  2 18:27 short.save
+-rw------- 1 jtk230002 sn      0 Oct  2 18:27 shrot
+{cslinux1:~} ~/.bashrc
+-bash: /home/010/j/jt/jtk230002/.bashrc: Permission denied
+{cslinux1:~} #functions can be saved in the ~/.bashrc so that they're loaded
+{cslinux1:~} #each time you log in
+{cslinux1:~}

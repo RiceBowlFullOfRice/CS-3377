@@ -1,0 +1,163 @@
+login as: jtk230002
+Pre-authentication banner message from server:
+|                       University of Texas at Dallas
+|                       Department of Computer Science
+|
+|                 Use of UTD Information Systems is subject to
+|           the UTD Information Security and Acceptable Use Policy.
+|
+|   Pursuant to Texas Administrative Code 202:
+|   (1) Unauthorized use is prohibited;
+|   (2) Usage may be subject to security testing and monitoring;
+|   (3) Misuse is subject to criminal prosecution; and
+|   (4) No expectation of privacy except as otherwise provided by applicable
+|       privacy laws.
+|
+|        ATTENTION: utdnetid != utdnetid@utdallas.edu (UTD != Google!)
+|
+|    Just use utdnetid, and for the love of programming, STOP USING ALL CAPS!
+|
+|   [[NOTE: All CS Graduate Students should use csgrads1.utdallas.edu      ]]
+|   [[   If you are a CS Graduate Student, you cannot logon to this server.]]
+|
+|
+|  ***** This system will require a connection to the GlobalProtect VPN startin
+> g
+|  on the following dates:
+|
+|  cslinux1.utdallas.edu - June 15, 2020
+|  cslinux2.utdallas.edu - June 22, 2020
+|
+|  ***** GlobalProtect VPN Instructions: https://www.utdallas.edu/oit/howto/vpn
+> /
+|
+End of banner message from server
+Keyboard-interactive authentication prompts from server:
+End of keyboard-interactive prompts from server
+    ┌──────────────────────────────────────────────────────────────────────┐
+    │                 • MobaXterm Personal Edition v25.2 •                 │
+    │               (SSH client, X server and network tools)               │
+    │                                                                      │
+    │ ⮞ SSH session to jtk230002@cslinux1.utdallas.edu                     │
+    │   • Direct SSH      :  ✓                                             │
+    │   • SSH compression :  ✓                                             │
+    │   • SSH-browser     :  ✓                                             │
+    │   • X11-forwarding  :  ✓  (remote display is forwarded through SSH)  │
+    │                                                                      │
+    │ ⮞ For more info, ctrl+click on help or visit our website.            │
+    └──────────────────────────────────────────────────────────────────────┘
+
+Last login: Thu Oct  2 18:27:47 2025 from 10.150.182.146
+
+                       ***---***---***---***---***---***
+                    csgrads1.utdallas.edu - CentOS Linux 7.9
+                 --All CS Graduate Students should use csgrads1--
+                      cs1.utdallas.edu - CentOS Linux 7.9
+                      cs2.utdallas.edu - CentOS Linux 7.9
+                       ***---***---***---***---***---***
+
+This system is for use by CS students who need a general purpose Linux system
+to complete homework assignments.  Computationally or resource intensive
+simulations will be throttled automatically.
+
+Thank you,
+CS Lab Manager
+cs-labs@utdallas.edu
+
+               /scratch disk space can be used for temporary files.
+      All files within /scratch will be erased on a regular basis (Sunday 0300).
+
+{cslinux1:~} cat > short
+echo 'hi there comets'
+{cslinux1:~} cat short
+echo 'hi there comets'
+{cslinux1:~} ./short
+hi there comets
+{cslinux1:~} ls -l short
+-rwx--x--x 1 jtk230002 sn 23 Oct  2 18:28 short
+{cslinux1:~} chod +x short
+bash: chod: command not found...
+{cslinux1:~} chmod +x short
+{cslinux1:~} ls -l short
+-rwx--x--x 1 jtk230002 sn 23 Oct  2 18:28 short
+{cslinux1:~} ./short
+hi there comets
+{cslinux1:~} nano short
+{cslinux1:~} nano short
+{cslinux1:~} cat short
+echo 'hi there comets'
+
+{cslinux1:~} nano first
+{cslinux1:~} chmod +x first
+{cslinux1:~} ./first UTD
+First argument: UTD
+{cslinux1:~} ./first
+First argument:
+{cslinux1:~} nano cptoback
+{cslinux1:~} nano cptobak
+{cslinux1:~} chmmod +x cptobak
+bash: chmmod: command not found...
+Similar command is: 'chmod'
+{cslinux1:~} chmod +x cptobak
+{cslinux1:~} ./cptobak first
+{cslinux1:~} ls
+?                           acts         cptob      kkkk         shor
+act3                        biglist.out  cptobak    lab2.sh      short
+act3.txt                    cd           days       ls.out       short.save
+activity-01_ch2_lab_0l.txt  ch4lab2      first      perl5        shrot
+activity02                  comet.txt    first.bak  public_html
+{cslinux1:~} touch "my file"
+{cslinux1:~} ls
+?                           acts         cptob      kkkk     public_html
+act3                        biglist.out  cptobak    lab2.sh  shor
+act3.txt                    cd           days       ls.out   short
+activity-01_ch2_lab_0l.txt  ch4lab2      first      my file  short.save
+activity02                  comet.txt    first.bak  perl5    shrot
+{cslinux1:~} ./cptobak "my file"
+cp: target ‘file.bak’ is not a directory
+{cslinux1:~} cp "$1" "$1.bak"
+cp: cannot stat ‘notify’: No such file or directory
+{cslinux1:~} ./cptobak "my file"
+cp: target ‘file.bak’ is not a directory
+{cslinux1:~} ls
+?                           acts         cptob      kkkk     public_html
+act3                        biglist.out  cptobak    lab2.sh  shor
+act3.txt                    cd           days       ls.out   short
+activity-01_ch2_lab_0l.txt  ch4lab2      first      my file  short.save
+activity02                  comet.txt    first.bak  perl5    shrot
+{cslinux1:~} nano first
+{cslinux1:~} chomod +x first
+bash: chomod: command not found...
+{cslinux1:~} chmod +x first
+{cslinux1:~} ./first
+First argument:
+{cslinux1:~} ./first UTD
+First argument: UTD
+{cslinux1:~} nano cptobak
+{cslinux1:~} chmod +x cptobak
+{cslinux1:~} ./cptobak first
+{cslinux1:~} ls
+?                           acts         cptob      kkkk     public_html
+act3                        biglist.out  cptobak    lab2.sh  shor
+act3.txt                    cd           days       ls.out   short
+activity-01_ch2_lab_0l.txt  ch4lab2      first      my file  short.save
+activity02                  comet.txt    first.bak  perl5    shrot
+{cslinux1:~} touch "my file"
+{cslinux1:~} ls
+?                           acts         cptob      kkkk     public_html
+act3                        biglist.out  cptobak    lab2.sh  shor
+act3.txt                    cd           days       ls.out   short
+activity-01_ch2_lab_0l.txt  ch4lab2      first      my file  short.save
+activity02                  comet.txt    first.bak  perl5    shrot
+{cslinux1:~} ./cptobak "my file"
+cp: target ‘file.bak’ is not a directory
+{cslinux1:~} nano cptobak
+{cslinux1:~} ./cptobak "my file"
+{cslinux1:~} ls
+?                           biglist.out  days       my file      short.save
+act3                        cd           first      my file.bak  shrot
+act3.txt                    ch4lab2      first.bak  perl5
+activity-01_ch2_lab_0l.txt  comet.txt    kkkk       public_html
+activity02                  cptob        lab2.sh    shor
+acts                        cptobak      ls.out     short
+{cslinux1:~}

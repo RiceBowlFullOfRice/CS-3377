@@ -1,0 +1,968 @@
+1. 
+{cslinux1:~} echo $0
+-bash
+
+2.
+{cslinux1:~} ls -lst
+total 248
+24 -rw------- 1 jtk230002 sn  0 Sep  2 13:14 kkkk
+32 drwx--x--x 3 jtk230002 sn 20 Aug 28 14:00 acts
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3.txt
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 activity-01_ch2_lab_0l.txt
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 ?
+32 drwxr-xr-x 2 jtk230002 sn  0 Aug 28 13:27 perl5
+32 drwx--x--x 2 jtk230002 sn  0 Apr 12  2024 public_html
+{cslinux1:~} ^C
+{cslinux1:~} ls -l
+total 248
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 ?
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3.txt
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 activity-01_ch2_lab_0l.txt
+drwx--x--x 3 jtk230002 sn 20 Aug 28 14:00 acts
+-rw------- 1 jtk230002 sn  0 Sep  2 13:14 kkkk
+drwxr-xr-x 2 jtk230002 sn  0 Aug 28 13:27 perl5
+drwx--x--x 2 jtk230002 sn  0 Apr 12  2024 public_html
+{cslinux1:~} ^C
+{cslinux1:~}
+
+3.
+
+login as: jtk230002
+Pre-authentication banner message from server:
+|                       University of Texas at Dallas
+|                       Department of Computer Science
+|
+|                 Use of UTD Information Systems is subject to
+|           the UTD Information Security and Acceptable Use Policy.
+|
+|   Pursuant to Texas Administrative Code 202:
+|   (1) Unauthorized use is prohibited;
+|   (2) Usage may be subject to security testing and monitoring;
+|   (3) Misuse is subject to criminal prosecution; and
+|   (4) No expectation of privacy except as otherwise provided by applicable
+|       privacy laws.
+|
+|        ATTENTION: utdnetid != utdnetid@utdallas.edu (UTD != Google!)
+|
+|    Just use utdnetid, and for the love of programming, STOP USING ALL CAPS!
+|
+|   [[NOTE: All CS Graduate Students should use csgrads1.utdallas.edu      ]]
+|   [[   If you are a CS Graduate Student, you cannot logon to this server.]]
+|
+|
+|  ***** This system will require a connection to the GlobalProtect VPN startin
+> g
+|  on the following dates:
+|
+|  cslinux1.utdallas.edu - June 15, 2020
+|  cslinux2.utdallas.edu - June 22, 2020
+|
+|  ***** GlobalProtect VPN Instructions: https://www.utdallas.edu/oit/howto/vpn
+> /
+|
+End of banner message from server
+Keyboard-interactive authentication prompts from server:
+End of keyboard-interactive prompts from server
+    ┌──────────────────────────────────────────────────────────────────────┐
+    │                 • MobaXterm Personal Edition v25.2 •                 │
+    │               (SSH client, X server and network tools)               │
+    │                                                                      │
+    │ ⮞ SSH session to jtk230002@cslinux1.utdallas.edu                     │
+    │   • Direct SSH      :  ✓                                             │
+    │   • SSH compression :  ✓                                             │
+    │   • SSH-browser     :  ✓                                             │
+    │   • X11-forwarding  :  ✓  (remote display is forwarded through SSH)  │
+    │                                                                      │
+    │ ⮞ For more info, ctrl+click on help or visit our website.            │
+    └──────────────────────────────────────────────────────────────────────┘
+
+Last login: Mon Sep  8 15:29:48 2025 from 10.162.174.142
+
+                       ***---***---***---***---***---***
+                    csgrads1.utdallas.edu - CentOS Linux 7.9
+                 --All CS Graduate Students should use csgrads1--
+                      cs1.utdallas.edu - CentOS Linux 7.9
+                      cs2.utdallas.edu - CentOS Linux 7.9
+                       ***---***---***---***---***---***
+
+This system is for use by CS students who need a general purpose Linux system
+to complete homework assignments.  Computationally or resource intensive
+simulations will be throttled automatically.
+
+Thank you,
+CS Lab Manager
+cs-labs@utdallas.edu
+
+               /scratch disk space can be used for temporary files.
+      All files within /scratch will be erased on a regular basis (Sunday 0300).
+
+{cslinux1:~} echo $0
+-bash
+{cslinux1:~} ls -lst
+total 248
+24 -rw------- 1 jtk230002 sn  0 Sep  2 13:14 kkkk
+32 drwx--x--x 3 jtk230002 sn 20 Aug 28 14:00 acts
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3.txt
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 activity-01_ch2_lab_0l.txt
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 ?
+32 drwxr-xr-x 2 jtk230002 sn  0 Aug 28 13:27 perl5
+32 drwx--x--x 2 jtk230002 sn  0 Apr 12  2024 public_html
+{cslinux1:~} ^C
+{cslinux1:~} ls -l
+total 248
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 ?
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3.txt
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 activity-01_ch2_lab_0l.txt
+drwx--x--x 3 jtk230002 sn 20 Aug 28 14:00 acts
+-rw------- 1 jtk230002 sn  0 Sep  2 13:14 kkkk
+drwxr-xr-x 2 jtk230002 sn  0 Aug 28 13:27 perl5
+drwx--x--x 2 jtk230002 sn  0 Apr 12  2024 public_html
+{cslinux1:~} ^C
+
+3.
+{cslinux1:~} man man
+
+       -7, --ascii
+              When viewing a pure ascii(7) manual page on a 7 bit terminal or terminal emulator, some characters may not display correctly when using  the
+              latin1(7)  device  description  with GNU nroff.  This option allows pure ascii manual pages to be displayed in ascii with the latin1 device.
+              It will not translate any latin1 text.  The following table shows the translations performed: some parts of it may only be  displayed  prop‐
+              erly when using GNU nroff's latin1(7) device.
+
+
+              Description           Octal   latin1   ascii
+              ─────────────────────────────────────────────
+              continuation hyphen    255      ‐        -
+              bullet (middle dot)    267      ·        o
+              acute accent           264      ´        '
+              multiplication sign    327      ×        x
+
+              If  the latin1 column displays correctly, your terminal may be set up for latin1 characters and this option is not necessary.  If the latin1
+              and ascii columns are identical, you are reading this page using this option or man did  not  format  this  page  using  the  latin1  device
+              description.  If the latin1 column is missing or corrupt, you may need to view manual pages with this option.
+
+              This option is ignored when using options -t, -H, -T, or -Z and may be useless for nroff other than GNU's.
+
+       -E encoding, --encoding=encoding
+              Generate output for a character encoding other than the default.  For backward compatibility, encoding may be an nroff device such as ascii,
+              latin1, or utf8 as well as a true character encoding such as UTF-8.
+
+       --no-hyphenation, --nh
+              Normally, nroff will automatically hyphenate text at line breaks even in words that do not contain hyphens, if it is necessary to do  so  to
+              lay  out  words  on  a line without excessive spacing.  This option disables automatic hyphenation, so words will only be hyphenated if they
+              already contain hyphens.
+
+              If you are writing a manual page and simply want to prevent nroff from hyphenating a word at an inappropriate point, do not use this option,
+              but  consult  the  nroff  documentation  instead; for instance, you can put "\%" inside a word to indicate that it may be hyphenated at that
+              point, or put "\%" at the start of a word to prevent it from being hyphenated.
+
+       --no-justification, --nj
+              Normally, nroff will automatically justify text to both margins.  This option disables full justification, leaving  justified  only  to  the
+              left margin, sometimes called "ragged-right" text.
+
+              If  you  are  writing a manual page and simply want to prevent nroff from justifying certain paragraphs, do not use this option, but consult
+ Manual page man(1) line 313 (press h for help or q to quit)
+h
+login as: jtk230002
+Pre-authentication banner message from server:
+|                       University of Texas at Dallas
+|                       Department of Computer Science
+|
+|                 Use of UTD Information Systems is subject to
+|           the UTD Information Security and Acceptable Use Policy.
+|
+|   Pursuant to Texas Administrative Code 202:
+|   (1) Unauthorized use is prohibited;
+|   (2) Usage may be subject to security testing and monitoring;
+|   (3) Misuse is subject to criminal prosecution; and
+|   (4) No expectation of privacy except as otherwise provided by applicable
+|       privacy laws.
+|
+|        ATTENTION: utdnetid != utdnetid@utdallas.edu (UTD != Google!)
+|
+|    Just use utdnetid, and for the love of programming, STOP USING ALL CAPS!
+|
+|   [[NOTE: All CS Graduate Students should use csgrads1.utdallas.edu      ]]
+|   [[   If you are a CS Graduate Student, you cannot logon to this server.]]
+|
+|
+|  ***** This system will require a connection to the GlobalProtect VPN startin
+> g
+|  on the following dates:
+|
+|  cslinux1.utdallas.edu - June 15, 2020
+|  cslinux2.utdallas.edu - June 22, 2020
+|
+|  ***** GlobalProtect VPN Instructions: https://www.utdallas.edu/oit/howto/vpn
+> /
+|
+End of banner message from server
+Keyboard-interactive authentication prompts from server:
+End of keyboard-interactive prompts from server
+    ┌──────────────────────────────────────────────────────────────────────┐
+    │                 • MobaXterm Personal Edition v25.2 •                 │
+    │               (SSH client, X server and network tools)               │
+    │                                                                      │
+    │ ⮞ SSH session to jtk230002@cslinux1.utdallas.edu                     │
+    │   • Direct SSH      :  ✓                                             │
+    │   • SSH compression :  ✓                                             │
+    │   • SSH-browser     :  ✓                                             │
+    │   • X11-forwarding  :  ✓  (remote display is forwarded through SSH)  │
+    │                                                                      │
+    │ ⮞ For more info, ctrl+click on help or visit our website.            │
+    └──────────────────────────────────────────────────────────────────────┘
+
+Last login: Mon Sep  8 15:29:48 2025 from 10.162.174.142
+
+                       ***---***---***---***---***---***
+                    csgrads1.utdallas.edu - CentOS Linux 7.9
+                 --All CS Graduate Students should use csgrads1--
+                      cs1.utdallas.edu - CentOS Linux 7.9
+                      cs2.utdallas.edu - CentOS Linux 7.9
+                       ***---***---***---***---***---***
+
+This system is for use by CS students who need a general purpose Linux system
+to complete homework assignments.  Computationally or resource intensive
+simulations will be throttled automatically.
+
+Thank you,
+CS Lab Manager
+cs-labs@utdallas.edu
+
+               /scratch disk space can be used for temporary files.
+      All files within /scratch will be erased on a regular basis (Sunday 0300).
+
+{cslinux1:~} echo $0
+-bash
+{cslinux1:~} ls -lst
+total 248
+24 -rw------- 1 jtk230002 sn  0 Sep  2 13:14 kkkk
+32 drwx--x--x 3 jtk230002 sn 20 Aug 28 14:00 acts
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3.txt
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 activity-01_ch2_lab_0l.txt
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 ?
+32 drwxr-xr-x 2 jtk230002 sn  0 Aug 28 13:27 perl5
+32 drwx--x--x 2 jtk230002 sn  0 Apr 12  2024 public_html
+{cslinux1:~} ^C
+{cslinux1:~} ls -l
+total 248
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 ?
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3.txt
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 activity-01_ch2_lab_0l.txt
+drwx--x--x 3 jtk230002 sn 20 Aug 28 14:00 acts
+-rw------- 1 jtk230002 sn  0 Sep  2 13:14 kkkk
+drwxr-xr-x 2 jtk230002 sn  0 Aug 28 13:27 perl5
+drwx--x--x 2 jtk230002 sn  0 Apr 12  2024 public_html
+{cslinux1:~} ^C
+{cslinux1:~} man man
+
+                   SUMMARY OF LESS COMMANDS
+
+      Commands marked with * may be preceded by a number, N.
+      Notes in parentheses indicate the behavior if N is given.
+      A key preceded by a caret indicates the Ctrl key; thus ^K is ctrl-K.
+
+  h  H                 Display this help.
+  q  :q  Q  :Q  ZZ     Exit.
+ ---------------------------------------------------------------------------
+
+                           MOVING
+
+  e  ^E  j  ^N  CR  *  Forward  one line   (or N lines).
+  y  ^Y  k  ^K  ^P  *  Backward one line   (or N lines).
+  f  ^F  ^V  SPACE  *  Forward  one window (or N lines).
+  b  ^B  ESC-v      *  Backward one window (or N lines).
+  z                 *  Forward  one window (and set window to N).
+  w                 *  Backward one window (and set window to N).
+  ESC-SPACE         *  Forward  one window, but don't stop at end-of-file.
+  d  ^D             *  Forward  one half-window (and set half-window to N).
+  u  ^U             *  Backward one half-window (and set half-window to N).
+  ESC-)  RightArrow *  Left  one half screen width (or N positions).
+  ESC-(  LeftArrow  *  Right one half screen width (or N positions).
+  F                    Forward forever; like "tail -f".
+  r  ^R  ^L            Repaint screen.
+  R                    Repaint screen, discarding buffered input.
+        ---------------------------------------------------
+        Default "window" is the screen height.
+        Default "half-window" is half of the screen height.
+ ---------------------------------------------------------------------------
+
+                          SEARCHING
+
+  /pattern          *  Search forward for (N-th) matching line.
+  ?pattern          *  Search backward for (N-th) matching line.
+  n                 *  Repeat previous search (for N-th occurrence).
+  N                 *  Repeat previous search in reverse direction.
+  ESC-n             *  Repeat previous search, spanning files.
+HELP -- Press RETURN for more, or q when done
+q
+q
+
+4.
+login as: jtk230002
+Pre-authentication banner message from server:
+|                       University of Texas at Dallas
+|                       Department of Computer Science
+|
+|                 Use of UTD Information Systems is subject to
+|           the UTD Information Security and Acceptable Use Policy.
+|
+|   Pursuant to Texas Administrative Code 202:
+|   (1) Unauthorized use is prohibited;
+|   (2) Usage may be subject to security testing and monitoring;
+|   (3) Misuse is subject to criminal prosecution; and
+|   (4) No expectation of privacy except as otherwise provided by applicable
+|       privacy laws.
+|
+|        ATTENTION: utdnetid != utdnetid@utdallas.edu (UTD != Google!)
+|
+|    Just use utdnetid, and for the love of programming, STOP USING ALL CAPS!
+|
+|   [[NOTE: All CS Graduate Students should use csgrads1.utdallas.edu      ]]
+|   [[   If you are a CS Graduate Student, you cannot logon to this server.]]
+|
+|
+|  ***** This system will require a connection to the GlobalProtect VPN startin
+> g
+|  on the following dates:
+|
+|  cslinux1.utdallas.edu - June 15, 2020
+|  cslinux2.utdallas.edu - June 22, 2020
+|
+|  ***** GlobalProtect VPN Instructions: https://www.utdallas.edu/oit/howto/vpn
+> /
+|
+End of banner message from server
+Keyboard-interactive authentication prompts from server:
+End of keyboard-interactive prompts from server
+    ┌──────────────────────────────────────────────────────────────────────┐
+    │                 • MobaXterm Personal Edition v25.2 •                 │
+    │               (SSH client, X server and network tools)               │
+    │                                                                      │
+    │ ⮞ SSH session to jtk230002@cslinux1.utdallas.edu                     │
+    │   • Direct SSH      :  ✓                                             │
+    │   • SSH compression :  ✓                                             │
+    │   • SSH-browser     :  ✓                                             │
+    │   • X11-forwarding  :  ✓  (remote display is forwarded through SSH)  │
+    │                                                                      │
+    │ ⮞ For more info, ctrl+click on help or visit our website.            │
+    └──────────────────────────────────────────────────────────────────────┘
+
+Last login: Mon Sep  8 15:29:48 2025 from 10.162.174.142
+
+                       ***---***---***---***---***---***
+                    csgrads1.utdallas.edu - CentOS Linux 7.9
+                 --All CS Graduate Students should use csgrads1--
+                      cs1.utdallas.edu - CentOS Linux 7.9
+                      cs2.utdallas.edu - CentOS Linux 7.9
+                       ***---***---***---***---***---***
+
+This system is for use by CS students who need a general purpose Linux system
+to complete homework assignments.  Computationally or resource intensive
+simulations will be throttled automatically.
+
+Thank you,
+CS Lab Manager
+cs-labs@utdallas.edu
+
+               /scratch disk space can be used for temporary files.
+      All files within /scratch will be erased on a regular basis (Sunday 0300).
+
+{cslinux1:~} echo $0
+-bash
+{cslinux1:~} ls -lst
+total 248
+24 -rw------- 1 jtk230002 sn  0 Sep  2 13:14 kkkk
+32 drwx--x--x 3 jtk230002 sn 20 Aug 28 14:00 acts
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3.txt
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 activity-01_ch2_lab_0l.txt
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 ?
+32 drwxr-xr-x 2 jtk230002 sn  0 Aug 28 13:27 perl5
+32 drwx--x--x 2 jtk230002 sn  0 Apr 12  2024 public_html
+{cslinux1:~} ^C
+{cslinux1:~} ls -l
+total 248
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 ?
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3.txt
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 activity-01_ch2_lab_0l.txt
+drwx--x--x 3 jtk230002 sn 20 Aug 28 14:00 acts
+-rw------- 1 jtk230002 sn  0 Sep  2 13:14 kkkk
+drwxr-xr-x 2 jtk230002 sn  0 Aug 28 13:27 perl5
+drwx--x--x 2 jtk230002 sn  0 Apr 12  2024 public_html
+{cslinux1:~} ^C
+{cslinux1:~} man man
+{cslinux1:~} man cat
+CAT(1)                                                                 User Commands                                                                CAT(1)
+
+
+
+NAME
+       cat - concatenate files and print on the standard output
+
+SYNOPSIS
+       cat [OPTION]... [FILE]...
+
+DESCRIPTION
+       Concatenate FILE(s), or standard input, to standard output.
+
+       -A, --show-all
+              equivalent to -vET
+
+       -b, --number-nonblank
+              number nonempty output lines, overrides -n
+
+       -e     equivalent to -vE
+
+       -E, --show-ends
+              display $ at end of each line
+
+       -n, --number
+              number all output lines
+
+       -s, --squeeze-blank
+              suppress repeated empty output lines
+
+       -t     equivalent to -vT
+
+       -T, --show-tabs
+              display TAB characters as ^I
+
+       -u     (ignored)
+
+       -v, --show-nonprinting
+              use ^ and M- notation, except for LFD and TAB
+ Manual page cat(1) line 1/74 47% (press h for help or q to quit)
+login as: jtk230002
+Pre-authentication banner message from server:
+|                       University of Texas at Dallas
+|                       Department of Computer Science
+|
+|                 Use of UTD Information Systems is subject to
+|           the UTD Information Security and Acceptable Use Policy.
+|
+|   Pursuant to Texas Administrative Code 202:
+|   (1) Unauthorized use is prohibited;
+|   (2) Usage may be subject to security testing and monitoring;
+|   (3) Misuse is subject to criminal prosecution; and
+|   (4) No expectation of privacy except as otherwise provided by applicable
+|       privacy laws.
+|
+|        ATTENTION: utdnetid != utdnetid@utdallas.edu (UTD != Google!)
+|
+|    Just use utdnetid, and for the love of programming, STOP USING ALL CAPS!
+|
+|   [[NOTE: All CS Graduate Students should use csgrads1.utdallas.edu      ]]
+|   [[   If you are a CS Graduate Student, you cannot logon to this server.]]
+|
+|
+|  ***** This system will require a connection to the GlobalProtect VPN startin
+> g
+|  on the following dates:
+|
+|  cslinux1.utdallas.edu - June 15, 2020
+|  cslinux2.utdallas.edu - June 22, 2020
+|
+|  ***** GlobalProtect VPN Instructions: https://www.utdallas.edu/oit/howto/vpn
+> /
+|
+End of banner message from server
+Keyboard-interactive authentication prompts from server:
+End of keyboard-interactive prompts from server
+    ┌──────────────────────────────────────────────────────────────────────┐
+    │                 • MobaXterm Personal Edition v25.2 •                 │
+    │               (SSH client, X server and network tools)               │
+    │                                                                      │
+    │ ⮞ SSH session to jtk230002@cslinux1.utdallas.edu                     │
+    │   • Direct SSH      :  ✓                                             │
+    │   • SSH compression :  ✓                                             │
+    │   • SSH-browser     :  ✓                                             │
+    │   • X11-forwarding  :  ✓  (remote display is forwarded through SSH)  │
+    │                                                                      │
+    │ ⮞ For more info, ctrl+click on help or visit our website.            │
+    └──────────────────────────────────────────────────────────────────────┘
+
+Last login: Mon Sep  8 15:29:48 2025 from 10.162.174.142
+
+                       ***---***---***---***---***---***
+                    csgrads1.utdallas.edu - CentOS Linux 7.9
+                 --All CS Graduate Students should use csgrads1--
+                      cs1.utdallas.edu - CentOS Linux 7.9
+                      cs2.utdallas.edu - CentOS Linux 7.9
+                       ***---***---***---***---***---***
+
+This system is for use by CS students who need a general purpose Linux system
+to complete homework assignments.  Computationally or resource intensive
+simulations will be throttled automatically.
+
+Thank you,
+CS Lab Manager
+cs-labs@utdallas.edu
+
+               /scratch disk space can be used for temporary files.
+      All files within /scratch will be erased on a regular basis (Sunday 0300).
+
+{cslinux1:~} echo $0
+-bash
+{cslinux1:~} ls -lst
+total 248
+24 -rw------- 1 jtk230002 sn  0 Sep  2 13:14 kkkk
+32 drwx--x--x 3 jtk230002 sn 20 Aug 28 14:00 acts
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3.txt
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 activity-01_ch2_lab_0l.txt
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 ?
+32 drwxr-xr-x 2 jtk230002 sn  0 Aug 28 13:27 perl5
+32 drwx--x--x 2 jtk230002 sn  0 Apr 12  2024 public_html
+{cslinux1:~} ^C
+{cslinux1:~} ls -l
+total 248
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 ?
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3.txt
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 activity-01_ch2_lab_0l.txt
+drwx--x--x 3 jtk230002 sn 20 Aug 28 14:00 acts
+-rw------- 1 jtk230002 sn  0 Sep  2 13:14 kkkk
+drwxr-xr-x 2 jtk230002 sn  0 Aug 28 13:27 perl5
+drwx--x--x 2 jtk230002 sn  0 Apr 12  2024 public_html
+{cslinux1:~} ^C
+{cslinux1:~} man man
+{cslinux1:~} man cat
+
+                   SUMMARY OF LESS COMMANDS
+
+      Commands marked with * may be preceded by a number, N.
+      Notes in parentheses indicate the behavior if N is given.
+      A key preceded by a caret indicates the Ctrl key; thus ^K is ctrl-K.
+
+  h  H                 Display this help.
+  q  :q  Q  :Q  ZZ     Exit.
+ ---------------------------------------------------------------------------
+
+                           MOVING
+
+  e  ^E  j  ^N  CR  *  Forward  one line   (or N lines).
+  y  ^Y  k  ^K  ^P  *  Backward one line   (or N lines).
+  f  ^F  ^V  SPACE  *  Forward  one window (or N lines).
+  b  ^B  ESC-v      *  Backward one window (or N lines).
+  z                 *  Forward  one window (and set window to N).
+  w                 *  Backward one window (and set window to N).
+  ESC-SPACE         *  Forward  one window, but don't stop at end-of-file.
+  d  ^D             *  Forward  one half-window (and set half-window to N).
+  u  ^U             *  Backward one half-window (and set half-window to N).
+  ESC-)  RightArrow *  Left  one half screen width (or N positions).
+  ESC-(  LeftArrow  *  Right one half screen width (or N positions).
+  F                    Forward forever; like "tail -f".
+  r  ^R  ^L            Repaint screen.
+  R                    Repaint screen, discarding buffered input.
+        ---------------------------------------------------
+        Default "window" is the screen height.
+        Default "half-window" is half of the screen height.
+ ---------------------------------------------------------------------------
+
+                          SEARCHING
+
+  /pattern          *  Search forward for (N-th) matching line.
+  ?pattern          *  Search backward for (N-th) matching line.
+  n                 *  Repeat previous search (for N-th occurrence).
+  N                 *  Repeat previous search in reverse direction.
+  ESC-n             *  Repeat previous search, spanning files.
+HELP -- Press RETURN for more, or q when done
+
+5. 
+login as: jtk230002
+Pre-authentication banner message from server:
+|                       University of Texas at Dallas
+|                       Department of Computer Science
+|
+|                 Use of UTD Information Systems is subject to
+|           the UTD Information Security and Acceptable Use Policy.
+|
+|   Pursuant to Texas Administrative Code 202:
+|   (1) Unauthorized use is prohibited;
+|   (2) Usage may be subject to security testing and monitoring;
+|   (3) Misuse is subject to criminal prosecution; and
+|   (4) No expectation of privacy except as otherwise provided by applicable
+|       privacy laws.
+|
+|        ATTENTION: utdnetid != utdnetid@utdallas.edu (UTD != Google!)
+|
+|    Just use utdnetid, and for the love of programming, STOP USING ALL CAPS!
+|
+|   [[NOTE: All CS Graduate Students should use csgrads1.utdallas.edu      ]]
+|   [[   If you are a CS Graduate Student, you cannot logon to this server.]]
+|
+|
+|  ***** This system will require a connection to the GlobalProtect VPN startin
+> g
+|  on the following dates:
+|
+|  cslinux1.utdallas.edu - June 15, 2020
+|  cslinux2.utdallas.edu - June 22, 2020
+|
+|  ***** GlobalProtect VPN Instructions: https://www.utdallas.edu/oit/howto/vpn
+> /
+|
+End of banner message from server
+Keyboard-interactive authentication prompts from server:
+End of keyboard-interactive prompts from server
+    ┌──────────────────────────────────────────────────────────────────────┐
+    │                 • MobaXterm Personal Edition v25.2 •                 │
+    │               (SSH client, X server and network tools)               │
+    │                                                                      │
+    │ ⮞ SSH session to jtk230002@cslinux1.utdallas.edu                     │
+    │   • Direct SSH      :  ✓                                             │
+    │   • SSH compression :  ✓                                             │
+    │   • SSH-browser     :  ✓                                             │
+    │   • X11-forwarding  :  ✓  (remote display is forwarded through SSH)  │
+    │                                                                      │
+    │ ⮞ For more info, ctrl+click on help or visit our website.            │
+    └──────────────────────────────────────────────────────────────────────┘
+
+Last login: Mon Sep  8 15:29:48 2025 from 10.162.174.142
+
+                       ***---***---***---***---***---***
+                    csgrads1.utdallas.edu - CentOS Linux 7.9
+                 --All CS Graduate Students should use csgrads1--
+                      cs1.utdallas.edu - CentOS Linux 7.9
+                      cs2.utdallas.edu - CentOS Linux 7.9
+                       ***---***---***---***---***---***
+
+This system is for use by CS students who need a general purpose Linux system
+to complete homework assignments.  Computationally or resource intensive
+simulations will be throttled automatically.
+
+Thank you,
+CS Lab Manager
+cs-labs@utdallas.edu
+
+               /scratch disk space can be used for temporary files.
+      All files within /scratch will be erased on a regular basis (Sunday 0300).
+
+{cslinux1:~} echo $0
+-bash
+{cslinux1:~} ls -lst
+total 248
+24 -rw------- 1 jtk230002 sn  0 Sep  2 13:14 kkkk
+32 drwx--x--x 3 jtk230002 sn 20 Aug 28 14:00 acts
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3.txt
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 activity-01_ch2_lab_0l.txt
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 ?
+32 drwxr-xr-x 2 jtk230002 sn  0 Aug 28 13:27 perl5
+32 drwx--x--x 2 jtk230002 sn  0 Apr 12  2024 public_html
+{cslinux1:~} ^C
+{cslinux1:~} ls -l
+total 248
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 ?
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3.txt
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 activity-01_ch2_lab_0l.txt
+drwx--x--x 3 jtk230002 sn 20 Aug 28 14:00 acts
+-rw------- 1 jtk230002 sn  0 Sep  2 13:14 kkkk
+drwxr-xr-x 2 jtk230002 sn  0 Aug 28 13:27 perl5
+drwx--x--x 2 jtk230002 sn  0 Apr 12  2024 public_html
+{cslinux1:~} ^C
+{cslinux1:~} man man
+{cslinux1:~} man cat
+{cslinux1:~} tput lines
+40
+{cslinux1:~} man cp
+       copy fails, or if --reflink=auto is specified, fall back to a standard copy.
+
+       The backup suffix is '~', unless set with --suffix or SIMPLE_BACKUP_SUFFIX.  The version control method may be selected via the --backup option  or
+       through the VERSION_CONTROL environment variable.  Here are the values:
+
+       none, off
+              never make backups (even if --backup is given)
+
+       numbered, t
+              make numbered backups
+
+       existing, nil
+              numbered if numbered backups exist, simple otherwise
+
+       simple, never
+              always make simple backups
+
+       As  a  special case, cp makes a backup of SOURCE when the force and backup options are given and SOURCE and DEST are the same name for an existing,
+       regular file.
+
+       GNU coreutils online help: <http://www.gnu.org/software/coreutils/> Report cp translation bugs to <http://translationproject.org/team/>
+
+AUTHOR
+       Written by Torbjorn Granlund, David MacKenzie, and Jim Meyering.
+
+COPYRIGHT
+       Copyright © 2013 Free Software Foundation, Inc.  License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>.
+       This is free software: you are free to change and redistribute it.  There is NO WARRANTY, to the extent permitted by law.
+
+SEE ALSO
+       The full documentation for cp is maintained as a Texinfo manual.  If the info and cp programs are properly installed at your site, the command
+
+              info coreutils 'cp invocation'
+
+       should give you access to the complete manual.
+
+
+
+GNU coreutils 8.22                                                     November 2020                                                                 CP(1)
+ Manual page cp(1) line 118/156 (END) (press h for help or q to quit)
+
+6. 
+login as: jtk230002
+Pre-authentication banner message from server:
+|                       University of Texas at Dallas
+|                       Department of Computer Science
+|
+|                 Use of UTD Information Systems is subject to
+|           the UTD Information Security and Acceptable Use Policy.
+|
+|   Pursuant to Texas Administrative Code 202:
+|   (1) Unauthorized use is prohibited;
+|   (2) Usage may be subject to security testing and monitoring;
+|   (3) Misuse is subject to criminal prosecution; and
+|   (4) No expectation of privacy except as otherwise provided by applicable
+|       privacy laws.
+|
+|        ATTENTION: utdnetid != utdnetid@utdallas.edu (UTD != Google!)
+|
+|    Just use utdnetid, and for the love of programming, STOP USING ALL CAPS!
+|
+|   [[NOTE: All CS Graduate Students should use csgrads1.utdallas.edu      ]]
+|   [[   If you are a CS Graduate Student, you cannot logon to this server.]]
+|
+|
+|  ***** This system will require a connection to the GlobalProtect VPN startin
+> g
+|  on the following dates:
+|
+|  cslinux1.utdallas.edu - June 15, 2020
+|  cslinux2.utdallas.edu - June 22, 2020
+|
+|  ***** GlobalProtect VPN Instructions: https://www.utdallas.edu/oit/howto/vpn
+> /
+|
+End of banner message from server
+Keyboard-interactive authentication prompts from server:
+End of keyboard-interactive prompts from server
+    ┌──────────────────────────────────────────────────────────────────────┐
+    │                 • MobaXterm Personal Edition v25.2 •                 │
+    │               (SSH client, X server and network tools)               │
+    │                                                                      │
+    │ ⮞ SSH session to jtk230002@cslinux1.utdallas.edu                     │
+    │   • Direct SSH      :  ✓                                             │
+    │   • SSH compression :  ✓                                             │
+    │   • SSH-browser     :  ✓                                             │
+    │   • X11-forwarding  :  ✓  (remote display is forwarded through SSH)  │
+    │                                                                      │
+    │ ⮞ For more info, ctrl+click on help or visit our website.            │
+    └──────────────────────────────────────────────────────────────────────┘
+
+Last login: Mon Sep  8 15:29:48 2025 from 10.162.174.142
+
+                       ***---***---***---***---***---***
+                    csgrads1.utdallas.edu - CentOS Linux 7.9
+                 --All CS Graduate Students should use csgrads1--
+                      cs1.utdallas.edu - CentOS Linux 7.9
+                      cs2.utdallas.edu - CentOS Linux 7.9
+                       ***---***---***---***---***---***
+
+This system is for use by CS students who need a general purpose Linux system
+to complete homework assignments.  Computationally or resource intensive
+simulations will be throttled automatically.
+
+Thank you,
+CS Lab Manager
+cs-labs@utdallas.edu
+
+               /scratch disk space can be used for temporary files.
+      All files within /scratch will be erased on a regular basis (Sunday 0300).
+
+{cslinux1:~} echo $0
+-bash
+{cslinux1:~} ls -lst
+total 248
+24 -rw------- 1 jtk230002 sn  0 Sep  2 13:14 kkkk
+32 drwx--x--x 3 jtk230002 sn 20 Aug 28 14:00 acts
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3.txt
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 activity-01_ch2_lab_0l.txt
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 ?
+32 drwxr-xr-x 2 jtk230002 sn  0 Aug 28 13:27 perl5
+32 drwx--x--x 2 jtk230002 sn  0 Apr 12  2024 public_html
+{cslinux1:~} ^C
+{cslinux1:~} ls -l
+total 248
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 ?
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3.txt
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 activity-01_ch2_lab_0l.txt
+drwx--x--x 3 jtk230002 sn 20 Aug 28 14:00 acts
+-rw------- 1 jtk230002 sn  0 Sep  2 13:14 kkkk
+drwxr-xr-x 2 jtk230002 sn  0 Aug 28 13:27 perl5
+drwx--x--x 2 jtk230002 sn  0 Apr 12  2024 public_html
+{cslinux1:~} ^C
+{cslinux1:~} man man
+{cslinux1:~} man cat
+{cslinux1:~} tput lines
+40
+{cslinux1:~} man cp
+{cslinux1:~} type echo
+echo is a shell builtin
+{cslinux1:~} help echo
+              displayed as usual.
+
+       LANG, LC_MESSAGES
+              Depending  on  system and implementation, either or both of $LANG and $LC_MESSAGES will be interrogated for the current message locale.  man
+              will display its messages in that locale (if available).  See setlocale(3) for precise details.
+
+FILES
+       /etc/man_db.conf
+              man-db configuration file.
+
+       /usr/share/man
+              A global manual page hierarchy.
+
+       /usr/share/man/index.(bt|db|dir|pag)
+              A traditional global index database cache.
+
+       /var/cache/man/index.(bt|db|dir|pag)
+              An FHS compliant global index database cache.
+
+SEE ALSO
+       apropos(1), groff(1), less(1), manpath(1), nroff(1), troff(1), whatis(1), zsoelim(1), setlocale(3), manpath(5), ascii(7), latin1(7),  man(7),  cat‐
+       man(8), mandb(8), the man-db package manual, FSSTND
+
+HISTORY
+       1990, 1991 - Originally written by John W. Eaton (jwe@che.utexas.edu).
+
+       Dec 23 1992: Rik Faith (faith@cs.unc.edu) applied bug fixes supplied by Willem Kasdorp (wkasdo@nikhefk.nikef.nl).
+
+       30th  April  1994  -  23rd February 2000: Wilf. (G.Wilford@ee.surrey.ac.uk) has been developing and maintaining this package with the help of a few
+       dedicated people.
+
+       30th October 1996 - 30th March 2001: Fabrizio Polacco <fpolacco@debian.org> maintained and enhanced this package for the Debian project,  with  the
+       help of all the community.
+
+       31st March 2001 - present day: Colin Watson <cjwatson@debian.org> is now developing and maintaining man-db.
+
+
+
+2.6.3                                                                   2012-09-17                                                                  MAN(1)
+ Manual page man(1) line 457/495 (END) (press h for help or q to quit)
+
+
+
+
+
+
+================================================================Entirety of console of all 6 steps:========================================================================================
+login as: jtk230002
+Pre-authentication banner message from server:
+|                       University of Texas at Dallas
+|                       Department of Computer Science
+|
+|                 Use of UTD Information Systems is subject to
+|           the UTD Information Security and Acceptable Use Policy.
+|
+|   Pursuant to Texas Administrative Code 202:
+|   (1) Unauthorized use is prohibited;
+|   (2) Usage may be subject to security testing and monitoring;
+|   (3) Misuse is subject to criminal prosecution; and
+|   (4) No expectation of privacy except as otherwise provided by applicable
+|       privacy laws.
+|
+|        ATTENTION: utdnetid != utdnetid@utdallas.edu (UTD != Google!)
+|
+|    Just use utdnetid, and for the love of programming, STOP USING ALL CAPS!
+|
+|   [[NOTE: All CS Graduate Students should use csgrads1.utdallas.edu      ]]
+|   [[   If you are a CS Graduate Student, you cannot logon to this server.]]
+|
+|
+|  ***** This system will require a connection to the GlobalProtect VPN startin
+> g
+|  on the following dates:
+|
+|  cslinux1.utdallas.edu - June 15, 2020
+|  cslinux2.utdallas.edu - June 22, 2020
+|
+|  ***** GlobalProtect VPN Instructions: https://www.utdallas.edu/oit/howto/vpn
+> /
+|
+End of banner message from server
+Keyboard-interactive authentication prompts from server:
+End of keyboard-interactive prompts from server
+    ┌──────────────────────────────────────────────────────────────────────┐
+    │                 • MobaXterm Personal Edition v25.2 •                 │
+    │               (SSH client, X server and network tools)               │
+    │                                                                      │
+    │ ⮞ SSH session to jtk230002@cslinux1.utdallas.edu                     │
+    │   • Direct SSH      :  ✓                                             │
+    │   • SSH compression :  ✓                                             │
+    │   • SSH-browser     :  ✓                                             │
+    │   • X11-forwarding  :  ✓  (remote display is forwarded through SSH)  │
+    │                                                                      │
+    │ ⮞ For more info, ctrl+click on help or visit our website.            │
+    └──────────────────────────────────────────────────────────────────────┘
+
+Last login: Mon Sep  8 15:29:48 2025 from 10.162.174.142
+
+                       ***---***---***---***---***---***
+                    csgrads1.utdallas.edu - CentOS Linux 7.9
+                 --All CS Graduate Students should use csgrads1--
+                      cs1.utdallas.edu - CentOS Linux 7.9
+                      cs2.utdallas.edu - CentOS Linux 7.9
+                       ***---***---***---***---***---***
+
+This system is for use by CS students who need a general purpose Linux system
+to complete homework assignments.  Computationally or resource intensive
+simulations will be throttled automatically.
+
+Thank you,
+CS Lab Manager
+cs-labs@utdallas.edu
+
+               /scratch disk space can be used for temporary files.
+      All files within /scratch will be erased on a regular basis (Sunday 0300).
+
+{cslinux1:~} echo $0
+-bash
+{cslinux1:~} ls -lst
+total 248
+24 -rw------- 1 jtk230002 sn  0 Sep  2 13:14 kkkk
+32 drwx--x--x 3 jtk230002 sn 20 Aug 28 14:00 acts
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3.txt
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 activity-01_ch2_lab_0l.txt
+32 drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 ?
+32 drwxr-xr-x 2 jtk230002 sn  0 Aug 28 13:27 perl5
+32 drwx--x--x 2 jtk230002 sn  0 Apr 12  2024 public_html
+{cslinux1:~} ^C
+{cslinux1:~} ls -l
+total 248
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 ?
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:37 act3.txt
+drwx--x--x 2 jtk230002 sn  0 Aug 28 13:34 activity-01_ch2_lab_0l.txt
+drwx--x--x 3 jtk230002 sn 20 Aug 28 14:00 acts
+-rw------- 1 jtk230002 sn  0 Sep  2 13:14 kkkk
+drwxr-xr-x 2 jtk230002 sn  0 Aug 28 13:27 perl5
+drwx--x--x 2 jtk230002 sn  0 Apr 12  2024 public_html
+{cslinux1:~} ^C
+{cslinux1:~} man man
+{cslinux1:~} man cat
+{cslinux1:~} tput lines
+40
+{cslinux1:~} man cp
+{cslinux1:~} type echo
+echo is a shell builtin
+{cslinux1:~} help echo
+--Man-- next: echo(1) [ view (return) | skip (Ctrl-D) | quit (Ctrl-C) ]

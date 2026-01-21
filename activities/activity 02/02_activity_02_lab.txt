@@ -1,0 +1,101 @@
+login as: jtk230002
+Pre-authentication banner message from server:
+|                       University of Texas at Dallas
+|                       Department of Computer Science
+|
+|                 Use of UTD Information Systems is subject to
+|           the UTD Information Security and Acceptable Use Policy.
+|
+|   Pursuant to Texas Administrative Code 202:
+|   (1) Unauthorized use is prohibited;
+|   (2) Usage may be subject to security testing and monitoring;
+|   (3) Misuse is subject to criminal prosecution; and
+|   (4) No expectation of privacy except as otherwise provided by applicable
+|       privacy laws.
+|
+|        ATTENTION: utdnetid != utdnetid@utdallas.edu (UTD != Google!)
+|
+|    Just use utdnetid, and for the love of programming, STOP USING ALL CAPS!
+|
+|   [[NOTE: All CS Graduate Students should use csgrads1.utdallas.edu      ]]
+|   [[   If you are a CS Graduate Student, you cannot logon to this server.]]
+|
+|
+|  ***** This system will require a connection to the GlobalProtect VPN startin
+> g
+|  on the following dates:
+|
+|  cslinux1.utdallas.edu - June 15, 2020
+|  cslinux2.utdallas.edu - June 22, 2020
+|
+|  ***** GlobalProtect VPN Instructions: https://www.utdallas.edu/oit/howto/vpn
+> /
+|
+End of banner message from server
+Keyboard-interactive authentication prompts from server:
+End of keyboard-interactive prompts from server
+    ┌──────────────────────────────────────────────────────────────────────┐
+    │                 • MobaXterm Personal Edition v25.2 •                 │
+    │               (SSH client, X server and network tools)               │
+    │                                                                      │
+    │ ⮞ SSH session to jtk230002@cslinux1.utdallas.edu                     │
+    │   • Direct SSH      :  ✓                                             │
+    │   • SSH compression :  ✓                                             │
+    │   • SSH-browser     :  ✓                                             │
+    │   • X11-forwarding  :  ✓  (remote display is forwarded through SSH)  │
+    │                                                                      │
+    │ ⮞ For more info, ctrl+click on help or visit our website.            │
+    └──────────────────────────────────────────────────────────────────────┘
+
+Last login: Mon Sep 15 14:59:40 2025 from 10.162.173.144
+
+                       ***---***---***---***---***---***
+                    csgrads1.utdallas.edu - CentOS Linux 7.9
+                 --All CS Graduate Students should use csgrads1--
+                      cs1.utdallas.edu - CentOS Linux 7.9
+                      cs2.utdallas.edu - CentOS Linux 7.9
+                       ***---***---***---***---***---***
+
+This system is for use by CS students who need a general purpose Linux system
+to complete homework assignments.  Computationally or resource intensive
+simulations will be throttled automatically.
+
+Thank you,
+CS Lab Manager
+cs-labs@utdallas.edu
+
+               /scratch disk space can be used for temporary files.
+      All files within /scratch will be erased on a regular basis (Sunday 0300).
+
+{cslinux1:~} mkdir ch4lab2
+{cslinux1:~} cd ch4lab2
+{cslinux1:~/ch4lab2} touch dog
+{cslinux1:~/ch4lab2} ls dog
+dog
+{cslinux1:~/ch4lab2} ls -l dog
+-rw------- 1 jtk230002 sn 0 Sep 15 15:16 dog
+{cslinux1:~/ch4lab2} #Who owns the file? -> jtk230002
+{cslinux1:~/ch4lab2} #To which group does it belong? -> sn
+{cslinux1:~/ch4lab2} #Permissions:
+{cslinux1:~/ch4lab2} # Owner: rw- (read and write)
+{cslinux1:~/ch4lab2} # Group: --- (no permissions)
+{cslinux1:~/ch4lab2} # Others: ---(no permissions)
+{cslinux1:~/ch4lab2} ls -l /bin/bash
+-rwxr-xr-x 1 root root 964536 Nov 24  2021 /bin/bash
+{cslinux1:~/ch4lab2} #Who owns the file? -> root
+{cslinux1:~/ch4lab2} #To which group does it belong? -> root
+{cslinux1:~/ch4lab2} #Permissions:
+{cslinux1:~/ch4lab2} # Owner: (read, write, and execute)
+{cslinux1:~/ch4lab2} # Group: r-x (read, execute)
+{cslinux1:~/ch4lab2} # Others: r-x (read, execute)
+{cslinux1:~/ch4lab2} #Which permissions apply to you? -> r-x (read, execute) as "others
+{cslinux1:~/ch4lab2} #I do not own the file so onl the group or other permissions apply to me
+{cslinux1:~/ch4lab2} ls -l dog
+-rw------- 1 jtk230002 sn 0 Sep 15 15:16 dog
+{cslinux1:~/ch4lab2} chmod u=rw,g=,o= dog
+{cslinux1:~/ch4lab2} ls -l dog
+-rw------- 1 jtk230002 sn 0 Sep 15 15:16 dog
+{cslinux1:~/ch4lab2} chmod u=r,g=r,o=r dog
+{cslinux1:~/ch4lab2} ls -l dog
+-r--r--r-- 1 jtk230002 sn 0 Sep 15 15:16 dog
+{cslinux1:~/ch4lab2}
